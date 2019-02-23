@@ -13,5 +13,10 @@ General analysis:
 
 
 Bibliografy:
+
 https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior
+
 https://www.hobbyconsolas.com/reportajes/street-fighter-ii-analisis-retro-136806
+
+https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres
+
