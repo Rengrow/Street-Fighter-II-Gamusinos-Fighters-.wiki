@@ -1,11 +1,14 @@
 Welcome page:
 
--Game title: Street Fighter II: The World Warrior
+-Game title: "Street Fighter II: The World Warrior". As a sequel to "Street Fighter" from 1987, it followed the one on one fighting with 2D sprites formula, adding an upgrade on mechanics (implementing combos, special moves, fighting against another player...), better designs for the characters and backgrounds, bonus stages... Overall, it defined the basis of what a fighting game is.
 
+-Students involved:
+
+Ferran-Roger Basart i Bosch: https://github.com/ferba93
 
 General analysis:
 
--Similar series: Art of Fighting, Asura blade, The King of Fighters, Marvel vs Capcom, Mortal Kombat, Blazblue, Power Instinct, Crimson Alive, Skullgirls, Fatal Fury, Jump Stars
+-Similar series: "Art of Fighting", "Asura blade", "The King of Fighters", "Marvel vs Capcom", "Mortal Kombat", "Blazblue", "Power Instinct", "Crimson Alive", "Skullgirls", "Fatal Fury", "Jump Stars"
 
 ·History of the game:
 
