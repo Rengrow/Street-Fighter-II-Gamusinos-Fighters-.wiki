@@ -5,7 +5,7 @@
 
 ## Students involved
 <p>Ferran-Roger Basart i Bosch: https://github.com/ferba93<br/>
-Rafael López Martínez: [Github](https://github.com/Rengrow) </p>
+Rafael López Martínez: [Git](https://github.com/Rengrow) </p>
 
 ## General analysis
 
@@ -13,7 +13,7 @@ Rafael López Martínez: [Github](https://github.com/Rengrow) </p>
 <p>1 vs 1, 2D fighting game</p>
 
 ### Similar series
-<p>"Art of Fighting", "Asura blade", "The King of Fighters", "Marvel vs Capcom", "Mortal Kombat", "Blazblue", "Power Instinct", "Crimson Alive", "Skullgirls", "Fatal Fury", "Jump Stars"</p>
+<p>"Art of Fighting", "Asura blade", "The King of Fighters", "Marvel vs Capcom", "Mortal Kombat", "Tekken", "Blazblue", "Power Instinct", "Crimson Alive", "Skullgirls", "Fatal Fury", "Jump Stars"</p>
 
 ### Market positioning
 <p>When it was launched, games ran on arcade machines, so anyone who had money on their pocket could have a try, being found on arcade centers and other establishments. Due to the lack of limitation on the accessability department, the marketing was oriented to those who were already consumers, so the publicity, which was mainly done by specialized magazine and word of mouth, was targeted from young to adult males.</p>
@@ -29,16 +29,16 @@ Rafael López Martínez: [Github](https://github.com/Rengrow) </p>
 
 ## Bibliografy:
 
-[https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior](https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior)
+<https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior>
 
-[https://www.hobbyconsolas.com/reportajes/street-fighter-ii-analisis-retro-136806](https://www.hobbyconsolas.com/reportajes/street-fighter-ii-analisis-retro-136806)
+<https://www.hobbyconsolas.com/reportajes/street-fighter-ii-analisis-retro-136806>
 
-[https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres](https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres)
+<https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres>
 
-[https://en.wikipedia.org/wiki/CP_System#Technical_specifications](https://en.wikipedia.org/wiki/CP_System#Technical_specifications)
+<https://en.wikipedia.org/wiki/CP_System#Technical_specifications>
 
-[https://en.wikipedia.org/wiki/Arcade_system_board#Capcom](https://en.wikipedia.org/wiki/Arcade_system_board#Capcom)
+<https://en.wikipedia.org/wiki/Arcade_system_board#Capcom>
 
-[https://es.wikipedia.org/wiki/Motorola_68000](https://es.wikipedia.org/wiki/Motorola_68000)
+<https://es.wikipedia.org/wiki/Motorola_68000)>
 
-[https://es.wikipedia.org/wiki/Yamaha_YM2151](https://es.wikipedia.org/wiki/Yamaha_YM2151)
+<https://es.wikipedia.org/wiki/Yamaha_YM2151>
