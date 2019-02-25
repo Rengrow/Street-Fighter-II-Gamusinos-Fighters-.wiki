@@ -7,6 +7,10 @@
 <p>Ferran-Roger Basart i Bosch: https://github.com/ferba93<br/>
 Rafael López Martínez: [Git](https://github.com/Rengrow) </p>
 
+## Gameplay of the original title
+[![Street Fighter II: The World Warrior arcade Ryu Gameplay](https://i.ytimg.com/vi/6OlenbCC4WI/maxresdefault.jpg)](https://www.youtube.com/watch?v=6OlenbCC4WI "Street Fighter II: The World Warrior arcade Ryu Gameplay")
+
+
 ## General analysis
 
 ### Genre
