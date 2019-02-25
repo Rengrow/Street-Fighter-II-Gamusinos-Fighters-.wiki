@@ -1,7 +1,3 @@
-<html>
-  <head>
-    <title>Street Fighter II - Gamusinos Fighters</title>
-  </head>
 # Welcome page:
 
 ## Game title
@@ -9,7 +5,7 @@
 
 ## Students involved
 <p>Ferran-Roger Basart i Bosch: https://github.com/ferba93<br/>
-Rafael López Martínez: [Github](https://github.com/Rengrow)</p>
+Rafael López Martínez: [Github](https://github.com/Rengrow) </p>
 
 ## General analysis
 
