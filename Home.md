@@ -5,15 +5,13 @@
 [![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/thumbnail_gameplay.jpg)](https://www.youtube.com/watch?v=6OlenbCC4WI "Street Fighter II: The World Warrior arcade Ryu Gameplay")
 
 ## Index
-<ul>
-<li>[Welcome page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[General Analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-</ul>
+* [Welcome page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)
+* [General Analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis)
+* [Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design)</li>
+* [UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI)</li>
+* [Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio)</li>
+* [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)</li>
+* [Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Bibliografy)
 
 ## Students involved
 Ferran-Roger Basart i Bosch: [Github](https://github.com/ferba93)<br/>
