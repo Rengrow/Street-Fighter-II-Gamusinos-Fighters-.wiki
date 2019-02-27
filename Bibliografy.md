@@ -14,6 +14,14 @@
 
 ## General Analysis
 
+- <https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior>
+- <https://www.hobbyconsolas.com/reportajes/street-fighter-ii-analisis-retro-136806>
+- <https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres>
+- <https://en.wikipedia.org/wiki/CP_System#Technical_specifications>
+- <https://en.wikipedia.org/wiki/Arcade_system_board#Capcom>
+- <https://es.wikipedia.org/wiki/Motorola_68000)>
+- <https://es.wikipedia.org/wiki/Yamaha_YM2151>
+
 ## Design
 
 ## UI
