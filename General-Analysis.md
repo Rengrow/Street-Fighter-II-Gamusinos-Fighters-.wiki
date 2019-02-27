@@ -6,10 +6,10 @@
 	- [Market Positioning](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#market-positioning)
 	- [Technical Profile](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#technical-profile)
 	- [History of-the Game](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#history-of-the-game)
-- [Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design)</li>
-- [UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI)</li>
-- [Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio)</li>
-- [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)</li>
+- [Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design)
+- [UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI)
+- [Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio)
+- [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)
 - [Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Bibliografy)
 
 ## Genre
