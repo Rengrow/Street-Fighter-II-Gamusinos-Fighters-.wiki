@@ -35,19 +35,3 @@
 <li>Artists: Eri Nakamura and Satoru Yamashita</li>
 <li>Compositors: Yoko Shimomura and Isao Abe</li>
 <p>Others: the game was so successful that it got ported to a variety of specific consoles, being the SNES port the most acclaimed one, with most reviews marking it over a 9 out of 10. It also had plenty of relaunches and sequels (being itself a sequel to the first game, "Street Fighter"), such as the "Street fighter II: Champion edition", "Street fighter II Turbo: Hyper Fighting", "Street fighter II: The New Challengers"..., and by itself won plenty of prizes in different awards, such as game of the year, best action game, best characters, best playability and one of the best games of all time.</p>
-
-## Bibliografy:
-
-<https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior>
-
-<https://www.hobbyconsolas.com/reportajes/street-fighter-ii-analisis-retro-136806>
-
-<https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres>
-
-<https://en.wikipedia.org/wiki/CP_System#Technical_specifications>
-
-<https://en.wikipedia.org/wiki/Arcade_system_board#Capcom>
-
-<https://es.wikipedia.org/wiki/Motorola_68000)>
-
-<https://es.wikipedia.org/wiki/Yamaha_YM2151>
