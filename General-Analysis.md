@@ -26,12 +26,11 @@
 
 ## History of the game
 
-<ul>
-<li>Original creators: Capcom</li>
-<li>Launch date: February 6, 1991, distributed by Capcom and Tectoy</li>
-<li>Producer: Yoshiki Okamoto</li>
-<li>Designers: Akira Nishitani and Akira Yasuda</li>
-<li>Programmers: Shinichi Ueyama, Seiji Okada, Yoshihiro Matsui and Motohide Eshiro</li>
-<li>Artists: Eri Nakamura and Satoru Yamashita</li>
-<li>Compositors: Yoko Shimomura and Isao Abe</li>
+- Original creators: Capcom
+- Launch date: February 6, 1991, distributed by Capcom and Tectoy
+- Producer: Yoshiki Okamoto
+- Designers: Akira Nishitani and Akira Yasuda
+- Programmers: Shinichi Ueyama, Seiji Okada, Yoshihiro Matsui and Motohide Eshiro
+- Artists: Eri Nakamura and Satoru Yamashita
+- Compositors: Yoko Shimomura and Isao Abe
 <p>Others: the game was so successful that it got ported to a variety of specific consoles, being the SNES port the most acclaimed one, with most reviews marking it over a 9 out of 10. It also had plenty of relaunches and sequels (being itself a sequel to the first game, "Street Fighter"), such as the "Street fighter II: Champion edition", "Street fighter II Turbo: Hyper Fighting", "Street fighter II: The New Challengers"..., and by itself won plenty of prizes in different awards, such as game of the year, best action game, best characters, best playability and one of the best games of all time.</p>
