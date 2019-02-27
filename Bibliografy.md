@@ -19,7 +19,7 @@
 - <https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres>
 - <https://en.wikipedia.org/wiki/CP_System#Technical_specifications>
 - <https://en.wikipedia.org/wiki/Arcade_system_board#Capcom>
-- <https://es.wikipedia.org/wiki/Motorola_68000)>
+- <https://es.wikipedia.org/wiki/Motorola_68000>
 - <https://es.wikipedia.org/wiki/Yamaha_YM2151>
 
 ## Design
