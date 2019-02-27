@@ -6,9 +6,9 @@
 - [UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI)
 - [Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio)
 - [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)
-	- [Mood analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay)
-	- [Sprites](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay)
-	- [Level Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay)
+	- [Mood analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#mood-analysis)
+	- [Sprites](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#sprites)
+	- [Level Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#level-art)
 - [Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Bibliografy)
 
 ## Mood analysis
