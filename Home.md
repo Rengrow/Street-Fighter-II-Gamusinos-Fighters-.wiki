@@ -1,14 +1,3 @@
-## Game title
-<p>"Street Fighter II: The World Warrior". As a sequel to "Street Fighter" from 1987, it followed the one on one fighting with 2D sprites formula, adding an upgrade on mechanics (implementing combos, special moves, fighting against another player...), better designs for the characters and backgrounds, bonus stages... Overall, it defined the basis of what a fighting game is.</p>
-
-## Students involved
-Ferran-Roger Basart i Bosch: [Github](https://github.com/ferba93)<br/>
-Rafael López Martínez: [Github](https://github.com/Rengrow)<br/>
-Adrià Serrano López: [Github](https://github.com/adriaserrano97)
-
-## Gameplay of the original title
-[![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/wiki_files/thumbnail_gameplay.jpg)](https://www.youtube.com/watch?v=6OlenbCC4WI "Street Fighter II: The World Warrior arcade Ryu Gameplay")
-
 ## General analysis
 
 ### Genre
