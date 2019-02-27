@@ -1,7 +1,6 @@
 ## Index
 - [Welcome page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)
 - [General Analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis)
-	- [Genre](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#genre)
 - [Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design)
 - [UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI)
 	- [Workflow of menus](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI#workflow-of-menus)
