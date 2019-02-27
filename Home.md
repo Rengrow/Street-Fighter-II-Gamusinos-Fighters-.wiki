@@ -7,10 +7,10 @@
 ## Index
 - [Welcome page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)
 - [General Analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis)
-- [Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design)</li>
-- [UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI)</li>
-- [Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio)</li>
-- [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)</li>
+- [Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design)
+- [UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI)
+- [Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio)
+- [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)
 - [Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Bibliografy)
 
 ## Students involved
