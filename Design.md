@@ -10,7 +10,6 @@
 - [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)
 - [Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Bibliografy)
 
-
 ## Narrative structure
 
 ## Analysis of each level
