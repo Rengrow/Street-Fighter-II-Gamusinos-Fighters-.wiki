@@ -1,13 +1,16 @@
 ## Index
-<ul>
-<li>[Welcome page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[General Analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-<li>[Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)</li>
-</ul>
+- [Welcome page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)
+- [General Analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis)
+	- [Genre](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#genre)
+	- [Similar Series](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#similar-series)
+	- [Market Positioning](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#market-positioning)
+	- [Technical Profile](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#technical-profile)
+	- [History of-the Game](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis#history-of-the-game)
+- [Design](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design)</li>
+- [UI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI)</li>
+- [Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio)</li>
+- [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)</li>
+- [Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Bibliografy)
 
 ## Genre
 <p>1 vs 1, 2D fighting game</p>
