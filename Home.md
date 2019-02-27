@@ -39,7 +39,7 @@
 Ferran-Roger Basart i Bosch: [Github](https://github.com/ferba93)<br/>
 Rafael López Martínez: [Github](https://github.com/Rengrow)<br/>
 Adrià Serrano López: [Github](https://github.com/adriaserrano97)<br/>
-José Luís Redondo Tello: [Github] (https://github.com/jose-tello)
+José Luís Redondo Tello: [Github](https://github.com/jose-tello)
 
 ## Team Photo
 
