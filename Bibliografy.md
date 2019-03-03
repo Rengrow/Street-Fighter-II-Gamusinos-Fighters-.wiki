@@ -7,6 +7,7 @@
 - <https://en.wikipedia.org/wiki/Arcade_system_board#Capcom>
 - <https://es.wikipedia.org/wiki/Motorola_68000>
 - <https://es.wikipedia.org/wiki/Yamaha_YM2151>
+- <https://streetfighter.fandom.com/es/wiki/Street_Fighter_II>
 
 ## Design
 
