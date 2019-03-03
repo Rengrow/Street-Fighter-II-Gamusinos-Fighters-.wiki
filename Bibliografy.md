@@ -29,5 +29,6 @@
 ## Audio
 
 - <https://www.sounds-resource.com/arcade/streetfighteriicps1/sound/211/>
+- <https://www.youtube.com/playlist?list=PL-vD6rIjXrcL5VrydkJ_u7fgPO7uqvT8W>
 
 ## Art
