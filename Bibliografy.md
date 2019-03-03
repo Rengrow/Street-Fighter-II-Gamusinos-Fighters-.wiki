@@ -17,5 +17,6 @@
 - <https://www.sounds-resource.com/arcade/streetfighteriicps1/sound/211/>
 - <https://www.youtube.com/playlist?list=PL-vD6rIjXrcL5VrydkJ_u7fgPO7uqvT8W>
 - <https://street-fighter-sprites.fandom.com/wiki/Street_Fighter_II:_The_World_Warrior/Stages>
+- <http://www.vgmuseum.com/end/arcade/a/streetryu.htm>
 
 ## Art
