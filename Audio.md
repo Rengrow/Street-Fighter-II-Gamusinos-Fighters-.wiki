@@ -61,7 +61,7 @@ This song plays in the Bonus Stages
 
 [15.	Here Comes A New Challenger](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/new_challenger.ogg)
 
-Theis song plays when a new challenger appear
+This song plays when a new challenger appear
 
 [16.	Japan (E. Honda) I](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/japan_h_1.ogg)
 
