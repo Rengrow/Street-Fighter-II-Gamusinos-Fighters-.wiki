@@ -210,6 +210,128 @@ This is an unused song that is in the game
 
 ## FX
 
+- [Announcer - 1](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_1.wav)
+	- The announcer says 1 in the countdown of the continue screen
+- [Announcer - 2](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_2.wav)
+	- The announcer says 2 in the countdown of the continue screen
+
+- [Announcer - 3](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_3.wav)
+	- The announcer says 3 in the countdown of the continue screen
+
+- [Announcer - 4](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_4.wav)
+	- The announcer says 4 in the countdown of the continue screen
+
+- [Announcer - 5](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_5.wav)
+	- The announcer says 5 in the countdown of the continue screen
+
+- [Announcer - 6](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_6.wav)
+	- The announcer says 6 in the countdown of the continue screen
+
+- [Announcer - 7](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_7.wav)
+	- The announcer says 7 in the countdown of the continue screen
+
+- [Announcer - 8](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_8.wav)
+	- The announcer says 8 in the countdown of the continue screen
+
+- [Announcer - 9](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_9.wav)
+	- The announcer says 9 in the countdown of the continue screen
+
+- [Announcer - Brazil](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_brazil.wav)
+	- The announcer says Brazil when you arrive in the world screen
+
+- [Announcer - China](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_china.wav)
+	- The announcer says China when you arrive in the world screen
+
+- [Announcer - India](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_india.wav)
+	- The announcer says India when you arrive in the world screen
+
+- [Announcer - Japan](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_japan.wav)
+	- The announcer says Japan when you arrive in the world screen
+
+- [Announcer - Spain](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_spain.wav)
+	- The announcer says Spain when you arrive in the world screen
+
+- [Announcer - Thailand](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_thailand.wav)
+	- The announcer says Thailand when you arrive in the world screen
+
+- [Announcer - USA](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_usa.wav)
+	- The announcer says USA when you arrive in the world screen
+
+- [Announcer - USSR](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_ussr.wav)
+	- The announcer says USSR when you arrive in the world screen
+
+- [Announcer - Fight](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_fight.wav)
+	- The announcer says Fight when you start a round
+
+- [Announcer - Final](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_final.wav)
+	- The announcer says Final when you start the final round of a fight
+
+- [Announcer - Lose](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_lose.wav)
+	- The announcer says Lose when you lose a fight
+
+- [Announcer - Perfect](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_perfect.wav)
+	- The announcer says Perfect when you win a round without lose life
+
+- [Announcer - Round](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_round.wav)
+	- The announcer says Round when you start a round and it combinates with other sounds
+
+- [Announcer - You](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_you.wav)
+	- The announcer says You when you win or lose a round and it combinates with the sounds of win and lose
+
+- [Announcer - Win](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_win.wav)
+	- The announcer says Win when you win a round
+
+- [Blanka - Growl](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/blanka_growl.wav)
+	- Blanka Growl when you win a round and he does his win pose
+
+- [Blanka - Roar](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/blanka_raoar.wav)
+	- Blanka Roar when you defeat him
+
+- [Chun Li - Kick](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_kick.wav)
+	- Blanka Growl when you win a round and he does his win pose
+
+- [Dhalsim - Fire](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/dhalsim_fire.wav)
+	- Dhalsim says Fire when you use his attack Yoga Fire
+
+- [Dhalsim - Flame](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/dhalsim_flame.wav)
+	- Dhalsim says Flame when you use his attack Yoga Flame
+
+- [Dhalsim - Yoga](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/dhalsim_yoga.wav)
+	- Dhalsim says Yoga when you use his attacks Yoga Fire and Yoga Flame
+
+- [Guile - Sonic Boom](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/guile_sonicBoom.wav)
+	- Guile says Sonic Boom when you use his attack Sonic Boom
+
+- [Honda - Duf Goi](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/honda_dufGoi.wav)
+	- Honda says Duf Goi when you use his attack Duf Goi
+
+- [Ryu and Ken - Tatsumaki](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ryu-ken_kick.wav)
+	- Ryu and Ken Tatsumaki when you use their attack Tatsumaki
+
+- [Ryu and Ken - Shoryuken](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ryu-ken_shoryuken.wav)
+	- Ryu and Ken Shoryuken when you use their attack Shoryuken
+
+- [Ryu and Ken - Uggh](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ryu-ken_uggh.wav)
+	- Ryu and Ken Ugghwhen you defeat one of them
+
+- [Ryu and Ken - Hadouken](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ryu_ken_hadouken.wav)
+	- Ryu and Ken Hadouken when you use their attack Hadouken
+
+- [Sagat - Tiger](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/sagat_tiger.wav)
+	- Sagat says Tiger when you use his attack Tiger
+
+- [Sagat - Uppercut](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/sagat_uppercut.wav)
+	- Sagat says Uppercut when you use his attack Uppercut
+
+- [Vega - Yodel](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/vega_yodel.wav)
+	- Vega sings yodel when he wins
+
+- [Zangief - Grunt](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/zangief_grunt.wav)
+	- Zangief grunt's when he does a grip
+
+
+- [Zangief - Laugh](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/zangief_laugh.wav)
+	- Zangief Laughs when he wins
 
 ## Individual links to all the files
 
