@@ -21,3 +21,5 @@
 - <http://www.vgmuseum.com/end/arcade/a/streetryu.htm>
 
 ## Art
+- <https://www.spriters-resource.com/arcade/streetfighter2/sheet/60224/>
+- <https://mega.nz/#!IUE2UBxT!UDFi0rQKKbVreJ7_Ppm-lBNctQSkhC-gVrRBVyvqjnc>
