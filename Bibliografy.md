@@ -8,6 +8,7 @@
 - <https://es.wikipedia.org/wiki/Motorola_68000>
 - <https://es.wikipedia.org/wiki/Yamaha_YM2151>
 - <https://streetfighter.fandom.com/es/wiki/Street_Fighter_II>
+- <https://en.wikipedia.org/wiki/List_of_Street_Fighter_video_games>
 
 ## Design
 
