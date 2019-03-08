@@ -13,6 +13,7 @@
 ## Design
 
 - <https://streetfighter.fandom.com/wiki/Street_Fighter_series>
+- <https://sf2platinum.wordpress.com/2017/01/20/the-ai-engine/>
 
 ## UI
 
