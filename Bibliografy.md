@@ -12,6 +12,8 @@
 
 ## Design
 
+- <https://streetfighter.fandom.com/wiki/Street_Fighter_series>
+
 ## UI
 
 ## Audio
