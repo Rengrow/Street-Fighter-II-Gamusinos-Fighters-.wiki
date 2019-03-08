@@ -1,6 +1,6 @@
 ## Narrative structure
 
-The story continues after the first World Fighting Championship, which Ryu won after defeating Sagat.
+The story continues after the first World Fighting Championship, which Ryu won after defeating Sagat. That much is clear. However, the timeline is convoluted and non-canon: at the release of the game, it was supposed to be a second edition of the World Fighting Championship, but as years passed, later games adapted chronologically earlier events. In any case, most of the narrative of "Street Fighter II: The World Warrior" is centred around the different unique own stories of each character, which you can discover after beating the last boss, Dictator.
 
 ## Analysis of each level
 
