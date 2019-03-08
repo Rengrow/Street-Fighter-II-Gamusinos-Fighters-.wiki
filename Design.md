@@ -6,7 +6,7 @@ Before begining the analysis of each level, we think worthy pointing out the fac
 
 
 
-When defeating all playable characters consecutively, the game throws at the player the for NPC bosses.
+When defeating all playable characters consecutively, the game throws at the player the for NPC bosses in consecutives battles.
 
 ## Gameplay
 
