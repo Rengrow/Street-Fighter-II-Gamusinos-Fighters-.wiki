@@ -24,3 +24,7 @@
 ## Art
 - <https://www.spriters-resource.com/arcade/streetfighter2/sheet/60224/>
 - <https://mega.nz/#!IUE2UBxT!UDFi0rQKKbVreJ7_Ppm-lBNctQSkhC-gVrRBVyvqjnc>
+- <https://streetfighter.fandom.com/wiki/Chun-Li/Gallery>
+- <https://streetfighter.fandom.com/wiki/Ryu/Gallery>
+- <https://streetfighter.fandom.com/wiki/Zangief/Gallery#SFTM>
+
