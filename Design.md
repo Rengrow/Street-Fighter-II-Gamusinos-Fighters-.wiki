@@ -12,6 +12,18 @@ However, its interesting the fact that the AI is oversimplified, consisting of b
 
 The first seven levels consist on battle against the playable characters, excluding the one the player is using. The order in which those happen is completely irrelevant, since at the end of the day, they must all be fought. When defeating all playable characters consecutively, the game throws at the player the four NPC bosses in consecutive, separate battles, as the other ones were. Interestingly enough, the AI has scripted how to react to each type of move independently to the enemy they are fighting against, and every enemy you fight against has the same AI, so the difficulty (apart from the approach the player takes to each fighter, depending on the kind of fighter they chose) doesn't change from the first to the last opponent.
 
+### Collision boxes:
+
+| Blanka: Close standing hk |
+| ------------------------- |
+| !(https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%201.png) |
+| !(https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%202.png) |
+| ! (https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%203.png) |
+| ! (https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%204.png) |
+| ! (https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%205.png) |
+| ! (https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%206.png) |
+
+
 ## Gameplay
 
 ### Controls
