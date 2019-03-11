@@ -15,6 +15,14 @@
 
 - <https://streetfighter.fandom.com/wiki/Street_Fighter_series>
 - <https://sf2platinum.wordpress.com/2017/01/20/the-ai-engine/>
+- <https://es.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior>
+- <https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System>
+- <https://www.slagcoin.com/joystick/restrictors.html>
+- <https://newwavetoys.com/products/street-fighter-2-x-replicade>
+- <http://www.sanwa-d.co.jp/en/ >
+- <https://www.youtube.com/watch?v=fxCAsKdvj0U, Youtube>
+- <http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/ Fighter 101.net>
+- <https://www.youtube.com/watch?v=JzS96auqau0 Youtube>
 
 ## UI
 
