@@ -34,7 +34,8 @@ Close standing lk
 <em>Street fighter 2: The World Warrior</em> first appeared back in 1991, serving as one of the cornerstones of the “fighting game” revolution than took arcades by storm in the late 80s, early 90s era. As a clear consequence of that, the device players used to play the game was an arcade stick, which was inserted itself on a arcade cabinet. Later on 1992, an adaptation was released for Super Nintendo, changing a bit how the player interacted with he game. Further away from that period in time, the game has been re-mastered multiple times, hitting the latest instalment in 2006, with a Xbox / PS2 adaptation. In this explanation, we'll delve specifically into the arcade stick variant of the controls, since it's both the original and the intended way to experience the game.
 
 #### General Layout
-![6 buttons arcade stick layout](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/assets/images/wiki/Stick_wiki.png)
+![6 buttons arcade stick layout](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Stick_wiki.png)
+
 
 First, we'll start with the basics of how a arcade stick is structured. Then, we'll discuss how that layout affects directly the playability of the game. 
 
@@ -57,11 +58,11 @@ So, how can the different aspects of the arcade stick impact gameplay? We'll go 
 
 Starting with the directional stick, there are 2 main properties that affect gameplay: the gate and the grip. The gate is the piece of plastic of metal that is located beneath the stick itself, serving a double purpose:  lock it into motion, preventing it from moving freely without the player's action and limiting the are in which the stick can be moved.  
 
-ADD GATE IMAGE
+![Average Arcade Gate ](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/gate_wiki.jpg)
 
 Back in 1991, there were 2 types of gate: square gates (the originals, made in Japan) and the octagonal gates (found later in the USA/EU adaptation of the arcade game, following the typical occidental manufacture of arcades).
 
-ADD GATE TYPES IMAGE
+![The main two types of gates](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/gates_types_wiki.png)
 
 Octagonal gate: an octagonal gate provides the user with a more sensitive response to diagonal direction. By limiting the area of the diagonal direction, the player seldom miss inputs a diagonal jump while trying to move forward or backwards (something extremely relevant if trying to input a special move, as we'll discuss later). As an added bonus, the hand position to input a crouching defence is quite different to a standing defence, since both positions don't share a vertex. 
 
@@ -78,12 +79,11 @@ The square gate presents only one main disadvantage: it's equal distribution of 
 
 The second attribute of the directional stick is the grip. Here, we see again 2 distinct model, one present in Japan and another one for EU/USA. The Japanese grip is quite a bit shorter than it's counterpart, topped with a sphere. The American stick is a bit bigger, topped with a rubber bat that descends all the way down to the middle of the stick itself.
 
-ADD STICK IMAGE
+![The two main types of sticks](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/tops_wiki.jpg)
 
 Bluntly put, the Japanese grip is commonly regarded as flat out better. It's smaller, thus needing less movement to input the same commands than it's American counterpart. In addition, the grip of the hand itself around the stick is noticeably smoother in the Japanese version. This is direct consequence of it's spherical form, that allows the player to grab it in quite a different plethora of ways. Here, I'll present the most common ways of grabbing the stick, and whether or not such grip is possible using each type of stick.
 
-ADD TABLE
-
+![Most usual grip positions](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Grip_types_Wiki.png)
 
 However, if already used at one grip doable on an American stick, the difference is small enough so a player might prefer to stick to a familiar American stick rather than start getting used all the way up from zero with a Japanese stick. However, other than for “legacy purposes” or particular feel-driven opinion, there is no reason why anyone should use a American grip over a Japanese one.
 
