@@ -20,9 +20,9 @@
 - <https://www.slagcoin.com/joystick/restrictors.html>
 - <https://newwavetoys.com/products/street-fighter-2-x-replicade>
 - <http://www.sanwa-d.co.jp/en/ >
-- <https://www.youtube.com/watch?v=fxCAsKdvj0U, Youtube>
-- <http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/ Fighter 101.net>
-- <https://www.youtube.com/watch?v=JzS96auqau0 Youtube>
+- <https://www.youtube.com/watch?v=fxCAsKdvj0U>
+- <http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/>
+- <https://www.youtube.com/watch?v=JzS96auqau0>
 
 ## UI
 
