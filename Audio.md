@@ -210,6 +210,8 @@ This is an unused song that is in the game
 
 ## FX
 
+### Voices
+
 - [Announcer - 1](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_1.wav)
 	- The announcer says 1 in the countdown of the continue screen
 - [Announcer - 2](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_2.wav)
@@ -287,8 +289,32 @@ This is an unused song that is in the game
 - [Blanka - Roar](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/blanka_raoar.wav)
 	- Blanka Roar when you defeat him
 
-- [Chun Li - Kick](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_kick.wav)
-	- Blanka Growl when you win a round and he does his win pose
+- [Cheer - 1 - Unused](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/cheer_1_unused.wav)
+	- Unused audio of cheers probably though for the steps
+
+- [Cheer - 2 - Unused](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/cheer_2_unused.wav)
+	- Unused audio of cheers probably though for the steps
+
+- [Chun Li - Hakk - Unused](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_hakk_unused.wav)
+	- Unused audio of Chun Li screaming Hakk!
+
+- [!Chun Li - Hyooow](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_hyooow.wav)
+	- Chun Li says hyooow when you 
+
+- [Chun Li - Spinning Bird Kick](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_kick.wav)
+	- Chun Li says spinning bird kick when you uses her special attack spinning bird kick
+
+- [Chun Li - Laugh](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_laugh.wav)
+	- Chun Li laughs in the win position that she jumps
+
+- [Chun Li - Scream](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_scream.wav)
+	- Chun Li screams when you defeat her
+
+- [!Chun Li - Yap](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_yap.wav)
+	- Chun Li says Yap when
+
+- [!Chun Li - Yata](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_yata.wav)
+	- Chun Li says Yata when
 
 - [Dhalsim - Fire](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/dhalsim_fire.wav)
 	- Dhalsim says Fire when you use his attack Yoga Fire
@@ -299,6 +325,9 @@ This is an unused song that is in the game
 - [Dhalsim - Yoga](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/dhalsim_yoga.wav)
 	- Dhalsim says Yoga when you use his attacks Yoga Fire and Yoga Flame
 
+- [!EI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ei.wav)
+	- says ei
+
 - [Guile - Sonic Boom](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/guile_sonicBoom.wav)
 	- Guile says Sonic Boom when you use his attack Sonic Boom
 
@@ -306,22 +335,25 @@ This is an unused song that is in the game
 	- Honda says Duf Goi when you use his attack Duf Goi
 
 - [Ryu and Ken - Tatsumaki](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ryu-ken_kick.wav)
-	- Ryu and Ken Tatsumaki when you use their attack Tatsumaki
+	- Ryu and Ken say Tatsumaki when you use their attack Tatsumaki
 
 - [Ryu and Ken - Shoryuken](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ryu-ken_shoryuken.wav)
-	- Ryu and Ken Shoryuken when you use their attack Shoryuken
+	- Ryu and Ken say Shoryuken when you use their attack Shoryuken
 
 - [Ryu and Ken - Uggh](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ryu-ken_uggh.wav)
-	- Ryu and Ken Ugghwhen you defeat one of them
+	- Ryu and Ken say Uggh when you defeat one of them
 
 - [Ryu and Ken - Hadouken](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ryu_ken_hadouken.wav)
-	- Ryu and Ken Hadouken when you use their attack Hadouken
+	- Ryu and Ken say Hadouken when you use their attack Hadouken
 
 - [Sagat - Tiger](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/sagat_tiger.wav)
 	- Sagat says Tiger when you use his attack Tiger
 
 - [Sagat - Uppercut](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/sagat_uppercut.wav)
 	- Sagat says Uppercut when you use his attack Uppercut
+
+- [Uggh - unused](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/uggh_unused.wav)
+	- Unused audio that says uggh
 
 - [Vega - Yodel](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/vega_yodel.wav)
 	- Vega sings yodel when he wins
@@ -332,6 +364,95 @@ This is an unused song that is in the game
 
 - [Zangief - Laugh](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/zangief_laugh.wav)
 	- Zangief Laughs when he wins
+
+### Effects
+
+- [Barrel/Box Breaking](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/barrel_-_box_break.wav)
+	- Sounds that trigger when you hit a box or wood barrel and it breaks
+
+- [Barrel/Box Hit](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/barrel_hit_undestroyed.wav)
+	- Sounds that trigger when you hit a box or wood barrel and it doesn't break
+
+- [Blanka Thunder](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/blanka_thunder.wav)
+	- Sounds that trigger when Blanka does his special Electric Thunder
+
+- [Dictator Special](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/bison_special.wav)
+	- Sounds that trigger when Bison/The dictator does his special
+
+- [Blocked Hadouken](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/blocked_hadouken.wav)
+	- Sounds that trigger when someone blocks a hadouken
+
+- [Car/Brick Break](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/car_-_brick_break.wav)
+	- Sounds that trigger when someone breaks the car or the bricks
+
+- [Car Falling Down](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/car_falling_down.wav)
+	- Sounds that trigger when the car of the bonus level is destroyed and falls to the floor
+
+- [Coin](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/coin.wav)
+	- Sounds that trigger when someone insert a coin or press the start in the main menu
+
+- [Fist of the intro](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/fist_intro.wav)
+	- Sounds that trigger in the game intro when the character hits the another one
+
+- [Game Over](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/game_over.wav)
+	- Sounds that trigger the countdown of the continue screen reachs 0
+
+- [Glass break bonus car](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/glass_break_bonus_car.wav)
+	- Sounds that trigger when you hit the bonus car and the glass of it is breaking
+
+- [Grip](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/grip.wav)
+	- Sounds that trigger when someone do a grip
+
+- [High Fist](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/high_fist.wav)
+	- Sounds that trigger when someone do a high fist
+
+- [High Kick](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/high_kick.wav)
+	- Sounds that trigger when someone do a high kick
+
+- [Hit bonus car](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/hit_bonus_car.wav)
+	- Sounds that trigger when you hit the bonus car
+
+- [Iron Barrel Colision](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/iron_barrel_colision.wav)
+	- Sounds that trigger when the iron barrels colision with any other element
+
+- [Low Fist](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/low_fist.wav)
+	- Sounds that trigger when someone do a low fist
+
+- [Low Kick](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/low_kick.wav)
+	- Sounds that trigger when someone do a low kick
+
+- [Move in menu](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/move_menu.wav)
+	- Sounds that trigger when changes the selected option in a menu
+
+- [New Challenger](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/new_challenger.wav)
+	- Sounds that trigger when the player 2 press start
+
+- [On top Bonus Car](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/on_top_bonus_car.wav)
+	- Sounds that trigger when we jump on the bonus car
+
+- [Ranking Display](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/ranking_display.wav)
+	- Sounds that trigger when the ranking is displayed in the screen
+
+- [Score Up](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/score_up.wav)
+	- Sounds that trigger when the score is adding up and it sounds every time a point is added
+
+- [Select Menu Option](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/select_menu_option.wav)
+	- Sounds that trigger when select a menu option or a character in the character selecion screen
+
+- [Stage End](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/stage_end.wav)
+	- Sounds that trigger in the screen before a fight
+
+- [Travel](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/travel.wav)
+	- Sounds that trigger in the world screen when the airplane change his location
+
+- [Unhit Fist](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/unhit_fist.wav)
+	- Sounds that trigger when some do a fist and it doesn't connect
+
+- [VS Screen](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/vs_screen.wav)
+	- Sounds that trigger in the vs screen
+
+- [Unused Track](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/unused_track.wav)
+	- Unused track without name that is in the game code
 
 ## Individual links to all the files
 
