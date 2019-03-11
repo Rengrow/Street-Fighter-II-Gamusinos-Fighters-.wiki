@@ -20,6 +20,8 @@ Close standing hk
 
 ![Blanka: Close standing hk 1](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%201.png) ![Blanka: Close standing hk 2](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%202.png) ![Blanka: Close standing hk 3](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%203.png) ![Blanka: Close standing hk 4](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%204.png) ![Blanka: Close standing hk 5](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%205.png) ![Blanka: Close standing hk 6](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%206.png)
 
+Close standing hp
+![Blanka: Close standing hp](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/tree/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hp)
 
 ## Gameplay
 
