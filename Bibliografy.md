@@ -19,6 +19,7 @@
 ## UI
 
 - <https://www.spriters-resource.com/arcade/streetfighter2/>
+- <http://dsarena.free.fr/mugenlight/stages.php?refGame=1>
 
 ## Audio
 
