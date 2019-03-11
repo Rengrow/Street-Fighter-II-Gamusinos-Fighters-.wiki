@@ -14,7 +14,7 @@ The first seven levels consist on battle against the playable characters, exclud
 
 ### Collision boxes:
 
-| ! [Blanka: Close standing hk] (https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%201.png) |
+| [ ! [Blanka: Close standing hk] (https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%201.png) ] |
 | !(https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%202.png) |
 | ! (https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%203.png) |
 | ! (https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Close%20standing%20hk/cs%20hk%204.png) |
