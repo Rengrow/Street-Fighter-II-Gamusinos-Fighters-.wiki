@@ -482,3 +482,33 @@ Chun Li's Spinning Bird Kick
 </ul>
 
 So, as shown with this few examples, the nuances of each type of arcade stick can prove to be important to the user experience of each player, regardless of skill level or character choice.
+
+### Gameplay
+
+Street Fighter II: the World Warrior has quite a simple game overall structure, as almost every fighting game does (specially classic 2D fighting games). In a 1v1 match in Street Fighter II, there are only 3 game elements interacting: the 2 characters controlled by the players and the scenario's boundaries. Even if playing solo on the arcade version, the game behaves the exact same way, only one of the characters is controlled via IA.
+
+With that said, let's talk about the elements present in Street Fighter 2:
+![Game elements](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Figting_game_elements.png)
+
+<ol>
+<li>Characters fighting</li>
+<li>Character's names</li>
+<li>Rounds won by each player</li>
+<li>Remaining health bar (+ stun gauge, hidden to the player)</li>
+<li>Round time remaining</li>
+<li>Score</li>
+</ol>
+<ol>
+<il> In every match of Street Fighter II, there are two (and only two) fighters in the scene, each one controlled by one player. The main goal of the game is to defeat your opponent in a first-to-two environment.</il>
+
+<il> The name of the character appears below it's health bar, so it's easy to keep track of which one belongs to each character.</il>
+
+<il> A small hand doing the victory sign appears if that player has won one round, so you can check at first glance if you're in danger of losing the game, should you lose the round.</il>
+
+<il> The big yellow bar turns to red as you get hit, showing in a proportional manner how many HP you have left. Should your bar get to 0 before your opponents, you would lose the round. Another game mechanic tied to the health is the stun, as each attack you receive does both health damage and stun damage. Once your stun bar fills up, you get fully parallelized and unable to move for a short period of time or until hit. This “stun meter” resets to 0 after a character-dependent period of time has passed without being hit.</il>
+5 Shows how many seconds remaining there are in the round. Should it hit 0 before any health bar reaches 0, the character with more health remaining is declared the winner of said round. If such value is equal, the game assigns both characters a win (tie).
+
+<il>. Inside the match the score is irrelevant, serving just as a living testament of the arcade era, where most games were single player and the rankings were in fact determined by score. However, it increases as you perform different actions, adding up between consecutive matches (if playing solo on the arcade mode).</il>
+</ol>
+
+Beyond that, there are no more gameplay elements in play (besides the scenario itself, which we shall cover in “spacing”).
