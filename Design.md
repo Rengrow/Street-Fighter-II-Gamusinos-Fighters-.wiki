@@ -176,7 +176,7 @@ Throw
 
 ![Blanka: Throw 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Blanka/Unique%20moves/Throw/t1.png )
 
-####Chun-Li
+#### Chun-Li
 
 Close standing hk
 
