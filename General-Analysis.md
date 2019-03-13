@@ -21,6 +21,7 @@
 - Compositors: Yoko Shimomura and Isao Abe
 <p>Others: the game was so successful that it got ported to a variety of specific consoles, being the SNES port the most acclaimed one, with most reviews marking it over a 9 out of 10. It also had plenty of relaunches and sequels (being itself a sequel to the first game, "Street Fighter"), such as the "Street fighter II: Champion edition", "Street fighter II Turbo: Hyper Fighting", "Street fighter II: The New Challengers"..., and by itself won plenty of prizes in different awards, such as game of the year, best action game, best characters, best playability and one of the best games of all time.</p>
 <p>The ports of the game were to various platforms, starting from arcade to the SNES, ZX Spectrum, Commodore 64, Atari ST, Amiga and PC. Regarding its versions, the game was followed by "Street Fighter II: Champion Edition" and "Street Fighter II Turbo: Hyper Fighting" in 1992, "Super Street Fighter II" in 1993, "Super Street Fighter II Turbo" in 1994, "Hyper Street Fighter II: the Anniversary Edition" in 2003, and finally, the "Ultra Street Fighter II: The Final Challengers".</p>
+
 <br> <br> 
 ***
 > * Return to [Page Index](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/General-Analysis).<br> 
