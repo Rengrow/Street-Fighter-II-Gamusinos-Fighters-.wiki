@@ -1,3 +1,16 @@
+## Page Index
+- [Narrative Structure](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#narrative-structure)
+- [Analysis of each Level](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#analysis-of-each-level)
+	- [Colision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#collision-boxes)
+- [Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay)
+	- [Controls](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#controls)
+		-[User interaction](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#user-interaction)
+		-[Special Moves](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#super-motions--special-moves)
+		-[Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay-1) 
+		-[Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#the-principles-of-street-fighter-ii) 
+
+<br /><br />
+
 ## Narrative structure
 
 The story continues after the first World Fighting Championship, which Ryu won after defeating Sagat. That much is clear. However, the timeline is convoluted and non-canon: at the release of the game, it was supposed to be a second edition of the World Fighting Championship, but as years passed, later games adapted chronologically earlier events. In any case, most of the narrative of "Street Fighter II: The World Warrior" is centred around the different unique own stories of each character, which you can discover after beating the last boss, Dictator.
@@ -1557,3 +1570,12 @@ In order to understand how a game of SFII is meant to be played we need only con
 <li> Player status: This includes quite the collection of varaibles: Character status flag (Standing, crouching, airborne, dizzy, stunned, recovering, grounded), HP remaining of both characters, approximate dizzy % of each character (In SF2, such information is hidden to the player. If we add to that that attacks do a random amount of dizzy damage within a range, we understand how each player can only make a wild guess about how close they are to dizzyness), rounds won by each player and time remaining in the round. This is probably the more non-objective thing to keep in mind and how the player takes all of that information in consideration depends heavily on personality and gameplay preferences. However, taking all of those variables into account does help to make the correct decision. For example, if we have more HP then our opponent with 4 seconds left of round, probably is correct to just flee our opponent and try to win by default once that timer hits zero. </li>
 </ul>
 So, we now know how a match of SF2 is supposed to look like: Two players trying to position themselves in a way they have tactical advantatge, witht the intent to use that advantatge to reduce their opponent's HP to zero before their own HP does.
+
+<br> <br> 
+***
+> * Return to [Page Index](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design/#page-index).<br> 
+> * Go to the [Next Page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI).<br> 
+> * Return to [Main Page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki). 
+***
+> We don't own any of the information or images of this wiki. Street Fighter II and all of the content used for the wiki is property of Capcom. Every piece of content is used and can be used by anyone for non-commercial projects.
+***
