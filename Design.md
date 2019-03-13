@@ -1221,11 +1221,6 @@ Unique moves: Tatsumaki Recovery
 
 ![Ryu: Tatsumaki Recovery 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ryu/Unique%20moves/Tatsumaki%20recovery/tr1.png ) ![Ryu: Tatsumaki Recovery 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ryu/Unique%20moves/Tatsumaki%20recovery/tr2.png ) ![Ryu: Tatsumaki Recovery 3]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ryu/Unique%20moves/Tatsumaki%20recovery/tr3.png ) ![Ryu: Tatsumaki Recovery 4]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ryu/Unique%20moves/Tatsumaki%20recovery/tr4.png )
 
-## Gameplay
-
-### Controls
-<em>Street fighter 2: The World Warrior</em> first appeared back in 1991, serving as one of the cornerstones of the “fighting game” revolution than took arcades by storm in the late 80s, early 90s era. As a clear consequence of that, the device players used to play the game was an arcade stick, which was inserted itself on a arcade cabinet. Later on 1992, an adaptation was released for Super Nintendo, changing a bit how the player interacted with he game. Further away from that period in time, the game has been re-mastered multiple times, hitting the latest instalment in 2006, with a Xbox / PS2 adaptation. In this explanation, we'll delve specifically into the arcade stick variant of the controls, since it's both the original and the intended way to experience the game.
-
 #### Zangief
 
 Close standing hk
@@ -1375,6 +1370,11 @@ Unique moves: Headbutt Strong
 Unique moves: Spinning Piledriver
 
 ![Zangief: Spinning Piledriver 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Zangief/Unique%20moves/Spinning%20piledriver/sp1.png )
+
+## Gameplay
+
+### Controls
+<em>Street fighter 2: The World Warrior</em> first appeared back in 1991, serving as one of the cornerstones of the “fighting game” revolution than took arcades by storm in the late 80s, early 90s era. As a clear consequence of that, the device players used to play the game was an arcade stick, which was inserted itself on a arcade cabinet. Later on 1992, an adaptation was released for Super Nintendo, changing a bit how the player interacted with he game. Further away from that period in time, the game has been re-mastered multiple times, hitting the latest instalment in 2006, with a Xbox / PS2 adaptation. In this explanation, we'll delve specifically into the arcade stick variant of the controls, since it's both the original and the intended way to experience the game.
 
 #### General Layout
 ![6 buttons arcade stick layout](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Stick_wiki.png)
