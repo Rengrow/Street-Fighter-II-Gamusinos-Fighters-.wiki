@@ -20,3 +20,7 @@ José Luís Redondo Tello: [Github](https://github.com/jose-tello)
 - [Audio](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio)
 - [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)
 - [Bibliografy](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Bibliografy)
+
+***
+> We don't own any of the information or images of this wiki. Street Fighter II and all of the content used for the wiki is property of Capcom. Every piece of content is used and can be used by anyone for non-commercial projects.
+***
