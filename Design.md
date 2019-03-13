@@ -857,20 +857,20 @@ First thing is understanding which are the player's options at any given time:
 <ol>
 <li> Attack</li>
 <ol>
-<li> Buttons</li>
-<li> Throws</li>
-<li>Specials</li>
+<li> Buttons</li>: The most basic form of attack. Each character has 6 attacks which properties change depending on the character status (standing, airborne, crouching).
+<li> Throws</li>: Unblockable attacks. Usually with long startups and not too much range.
+<li>Specials</li>: Character specific moves which can be executed combining hand motions and button presses.
 </ol>
 <li> Move</li>
 <ol>
-<li> Forward </li>
-<li> Backwards</li>
-<li>Jump</li>
-<li> Crouch</li>
+<li> Forward </li>: While moving forward, the character is vulnerable to attacks. However, lack of advancing gives the oponent an advantatge, since it's easier for the opponent to put you in the corner (we'll discuss later why this is highly undesirable).
+<li> Backwards</li>: Moving backward does block the opponents attacks. While extremely important, an excessive defensive approach is problematic since the opponent will be able to throw at little risk. 
+<li>Jump</li>: Jumping is essential to Street Fighter: it's the most common way to avoid projectiles wile maintaining initiative, as well as a perfect option to punish an opponents aggression (opponent performs a normal attack, player jumps over it an hits the opponent while it's still in hitstun, thus punishing it for whiffing a normal). Excessive jumping however is extremely dangerous, since most characters can punish it heavily on prediction.
+<li> Crouch</li>: Crouching prevents the character from moving, but lowers it's hitbox drastically. It's used to avoid high hitbox attacks or block low hitbox attacks (most crouching attacks are blocked crouching, but hit on standing guarding opponents).
 </ol>
-<li> Do nothing</li>
+<li> Do nothing</li>: 
 <ol>
-<li> React</li>
-<li> Predict</li>
+<li> React</li>: it's a usual tactic against over-agressive opponents to just stand actionless, waiting for them to perform an unsafe move (misstiming a jump or performing attacks with long startup while beign close to the opponent). Reacting to your opponent and punishing ther unsafe choices accordingly is in itself a plan of action.
+<li> Predict</li>: if picking up on opponent tendencies (for example, enemy Ryu always does a hadouken after landing from a jump), it is an aption to stay actionless while our opponent performs the initial ppart of our predicted behaviour and punishing them on the end. Following our example, we would jump towards our opponent inmediatly after jumping (predicting his hadouken). Should it come, we would avoid it and punish our opponent. Acting on prediction allows us to both punish almost all of our opponent actions, however, should we fail our prediction, our opponent would be able to punish us on reaction.
 </ol>
 </ol>
