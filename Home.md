@@ -16,7 +16,7 @@ José Luís Redondo Tello: [Github](https://github.com/jose-tello)
 
 ## Team Photo
 
-![Team photo](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/team_photo.png)
+![Team photo](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/team_photo.jpg)
 
 ## Index of sections
 - [Welcome page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)
