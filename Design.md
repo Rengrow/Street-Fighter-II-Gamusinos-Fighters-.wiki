@@ -761,7 +761,7 @@ Diagonal Jumping lp
 
 Diagonal Jumping mk
 
-![Guile: Diagonal Jumping mk 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk1.png ) ![Guile: Diagonal Jumping mk 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk2.png ) ![Guile: Diagonal Jumping mk 3]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk3.png ) ![Guile: Diagonal Jumping mk 4]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk4.png ) ![Guile: Diagonal Jumping mk 5]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk5.png )
+![Guile: Diagonal Jumping mk 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk1.png ) ![Guile: Diagonal Jumping mk 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk2.png ) ![Guile: Diagonal Jumping mk 3]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk3.png ) ![Guile: Diagonal Jumping mk 4]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20j%20mk4.png ) ![Guile: Diagonal Jumping mk 5]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Diagonal%20jumping%20mk/d%20mk5.png )
 
 Diagonal Jumping mp
 
@@ -793,7 +793,7 @@ Neutral Diagonal Jumping hk
 
 Neutral Jumping lk
 
-![Guile: Neutral Jumping lk 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Neutral%20Jumping%20lp/n%20j%20lk1.png ) ![Guile: Neutral Jumping lk 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Neutral%20Jumping%20lp/n%20j%20lk2.png ) ![Guile: Neutral Jumping lk 3]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Neutral%20Jumping%20lp/n%20j%20lk3.png )
+![Guile: Neutral Jumping lk 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Neutral%20Jumping%20lk/n%20j%20lk1.png ) ![Guile: Neutral Jumping lk 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Neutral%20Jumping%20lk/n%20j%20lk2.png ) ![Guile: Neutral Jumping lk 3]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Guile/Neutral%20Jumping%20lk/n%20j%20lk3.png )
 
 Neutral Jumping lp
 
@@ -919,7 +919,7 @@ Crouching mk
 
 Crouching mp
 
-![Ken: Crouching mp 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp1.png ) ![Ken: Crouching mp 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp2.png ) ![Ken: Crouching mp 3]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp3.png ) ![Ken: Crouching mp 4]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp4.png ) ![Ken: Crouching mp 5]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp51.png ) ![Ken: Crouching mp 6]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp6.png )
+![Ken: Crouching mp 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp1.png ) ![Ken: Crouching mp 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp2.png ) ![Ken: Crouching mp 3]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp3.png ) ![Ken: Crouching mp 4]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp4.png ) ![Ken: Crouching mp 5]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp5.png ) ![Ken: Crouching mp 6]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Crouching%20mp/c%20mp6.png )
 
 Diagonal Jumping hk
 
@@ -935,7 +935,7 @@ Diagonal Jumping lk
 
 Diagonal Jumping lp
 
-![Ken: Diagonal Jumping lp 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Diagonal%20jumping%20lp/d%20j%20lp%201.png ) ![Ken: Diagonal Jumping lp 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Diagonal%20jumping%20lp/d%20j%20lp%202.png )
+![Ken: Diagonal Jumping lp 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Diagonal%20jumping%20lp/d%20j%20lp%201.png ) ![Ken: Diagonal Jumping lp 2]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Diagonal%20jumping%20lp/d%20j%20lp2.png )
 
 Diagonal Jumping mk
 
@@ -1011,7 +1011,7 @@ Standing mp
 
 Unique moves: Throw
 
-![Ken: Throw 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/tree/master/assets/images/wiki/collision_box/Ken/Unique%20moves/Throw )
+![Ken: Throw 1]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ken/Unique%20moves/Throw/thow.png )
 
 Unique moves: Hadoken Startup
 
