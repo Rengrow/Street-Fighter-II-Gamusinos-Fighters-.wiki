@@ -4,10 +4,10 @@
 	- [Colision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#collision-boxes)
 - [Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay)
 	- [Controls](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#controls)
-		-[User interaction](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#user-interaction)
-		-[Special Moves](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#super-motions--special-moves)
-		-[Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay-1) 
-		-[Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#the-principles-of-street-fighter-ii) 
+		- [User interaction](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#user-interaction)
+		- [Special Moves](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#super-motions--special-moves)
+		- [Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay-1) 
+		- [Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#the-principles-of-street-fighter-ii) 
 
 <br /><br />
 
