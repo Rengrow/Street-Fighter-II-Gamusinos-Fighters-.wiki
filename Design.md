@@ -1570,12 +1570,19 @@ In order to understand how a game of SFII is meant to be played we need only con
 <li> Player status: This includes quite the collection of varaibles: Character status flag (Standing, crouching, airborne, dizzy, stunned, recovering, grounded), HP remaining of both characters, approximate dizzy % of each character (In SF2, such information is hidden to the player. If we add to that that attacks do a random amount of dizzy damage within a range, we understand how each player can only make a wild guess about how close they are to dizzyness), rounds won by each player and time remaining in the round. This is probably the more non-objective thing to keep in mind and how the player takes all of that information in consideration depends heavily on personality and gameplay preferences. However, taking all of those variables into account does help to make the correct decision. For example, if we have more HP then our opponent with 4 seconds left of round, probably is correct to just flee our opponent and try to win by default once that timer hits zero. </li>
 </ul>
 So, we now know how a match of SF2 is supposed to look like: Two players trying to position themselves in a way they have tactical advantatge, witht the intent to use that advantatge to reduce their opponent's HP to zero before their own HP does.
+
 <ul>
+
 <il>Dhalsim: the first instance of a keep-away character to ever appear in a fighting game. Extremely good projectiles in Yoga Fire and Yoga Flame, topping with far-reaching normals such as crouching mp or standing hk. Dhalsim always wants their opponents as far as possible. Dhalsim game plan should always be harrassing with projectiles and punishing his opponents attempts to jump over them. If the opponent is overly defensive due to his superior range, Dhalsim can be a lit more aggresive and attempt to close the gap in order to throw.</il>
+
 <il>Guile: the first instance of a charge character. His more disctint move, the Sonic Boom, requires to hold back for a while in order to "charge" the move (hence the name). He's quite versatile, beign able to pressure the opponent from afar and keep his pressure at melee range (due to his hard hitting normals). Guile players should be specially aware of opponent's jump-ins, since Guile's options to punish a jump while hard-hitting and multiple, are all quite slow.</il>
+
 <il>Chun Li: the most agile playable character by far. While not specially hard-hitting or enduring, his walk speed has no equal (as well as jump speed). This allows Chun Li to excel at footsies and punishing opponent mistakes. Chun Li tries to maximaze this situation and force airborne interactions, since she has multiple fast hitting attacks as well as an aerial throw.</il>
+
 <il>Blanka: Rushdown character. Always wants to be up close and personal, where his good normals can shine. In order to punish opponents trying to flee, he can perform a special move (rolling attack) to launch himself forward). To punish enemy jump-ins, he can do his most recognizable move: Electricity, a hard hitting attack with a hit box on top of his body.</il>
+
 <il>E. Honda: Slow moving, hard hitting behemoth. Large health pool but slow move and jump speed.</il>
+
 <il>Ken</il>
 <il>Ryu</il>
 <il>Zangief</il>
