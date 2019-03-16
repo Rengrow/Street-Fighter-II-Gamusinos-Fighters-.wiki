@@ -9,7 +9,7 @@
 
 ## Genre
 <p>
-1 vs 1, 2D fighting game [1.](https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior) 
+1 vs 1, 2D fighting game [1](https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior) 
 </p>
 
 ## Similar series
