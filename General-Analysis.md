@@ -13,7 +13,7 @@
 </p>
 
 ## Similar series
-<p>"Art of Fighting", "Asura blade", "The King of Fighters", "Marvel vs Capcom", "Mortal Kombat", "Tekken", "Blazblue", "Power Instinct", "Crimson Alive", "Skullgirls", "Fatal Fury", "Jump Stars" [[3|https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres]]
+<p>"Art of Fighting", "Asura blade", "The King of Fighters", "Marvel vs Capcom", "Mortal Kombat", "Tekken", "Power Instinct", "Crimson Alive", "Fatal Fury"[[3|https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres]]
 </p>
 
 ## Market positioning
