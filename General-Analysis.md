@@ -17,9 +17,7 @@
 ![Art of Fighting](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/art%20of%20fighting%20wiki.jpg) 
 </p>
 <p>
-![Asura blade](
-        /assets/images/wiki/Asura Blade wiki.png
-      ) 
+![Asura Blade](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Asura%20Blade%20wiki.png)
 </p>
 <p>
 ![The King of Fighters](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/King%20of%20fighters%20wiki.jpg)
