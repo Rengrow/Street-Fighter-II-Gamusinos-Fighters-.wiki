@@ -8,7 +8,7 @@
 <br /><br />
 
 ## Genre
-<p>1 vs 1, 2D fighting game [1.](https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior)</p>
+<p>1 vs 1, 2D fighting game [1.](https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior) </p>
 
 ## Similar series
 <p>"Art of Fighting", "Asura blade", "The King of Fighters", "Marvel vs Capcom", "Mortal Kombat", "Tekken", "Blazblue", "Power Instinct", "Crimson Alive", "Skullgirls", "Fatal Fury", "Jump Stars" ([3.](https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres))</p>
