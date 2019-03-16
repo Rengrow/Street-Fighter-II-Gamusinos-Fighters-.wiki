@@ -18,7 +18,6 @@
 	- [FX](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio#fx)
 		- [Voices](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio#voices)
 		- [Effects](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio#effects)
-	- [Individual links to all the files](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio#individual-links-to-all-the-files)
 - [Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art)
 	- [Mood analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#mood-analysis)
 	- [Sprites](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#sprites)
