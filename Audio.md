@@ -1,3 +1,9 @@
+## Page Index
+- [Music](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio#music)
+- [FX](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio#fx)
+	- [Voices](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio#voices)
+	- [Effects](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio#effects)
+<br /><br />
 ## Music
 [01.	Title](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/title.ogg)
 
