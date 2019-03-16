@@ -305,8 +305,8 @@
 - [Chun Li - Hakk - Unused](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_hakk_unused.wav)
 	- Unused audio of Chun Li screaming Hakk!
 
-- [!Chun Li - Hyooow](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_hyooow.wav)
-	- Chun Li says hyooow when you 
+- [Vega Jump](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_hyooow.wav)
+	- Vega makes this sound every time he leaps from the background back into the fight 
 
 - [Chun Li - Spinning Bird Kick](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_kick.wav)
 	- Chun Li says spinning bird kick when you uses her special attack spinning bird kick
@@ -317,11 +317,11 @@
 - [Chun Li - Scream](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_scream.wav)
 	- Chun Li screams when you defeat her
 
-- [!Chun Li - Yap](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_yap.wav)
-	- Chun Li says Yap when
+- [Chun Li - Yap](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_yap.wav)
+	- Chun Li says Yap multiple times while doing Lightning Legs
 
-- [!Chun Li - Yata](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_yata.wav)
-	- Chun Li says Yata when
+- [Chun Li - Yatta](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/chunLi_yata.wav)
+	- Chun Li says Yatta when clicking "continue" once defeated, and upon certain bonus stage completions
 
 - [Dhalsim - Fire](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/dhalsim_fire.wav)
 	- Dhalsim says Fire when you use his attack Yoga Fire
@@ -332,8 +332,8 @@
 - [Dhalsim - Yoga](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/dhalsim_yoga.wav)
 	- Dhalsim says Yoga when you use his attacks Yoga Fire and Yoga Flame
 
-- [!EI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ei.wav)
-	- says ei
+- [Vega - EI](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/ei.wav)
+	- Vega says ei when he throws the player
 
 - [Guile - Sonic Boom](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/guile_sonicBoom.wav)
 	- Guile says Sonic Boom when you use his attack Sonic Boom
