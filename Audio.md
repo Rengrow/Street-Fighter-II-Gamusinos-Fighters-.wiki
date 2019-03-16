@@ -460,6 +460,19 @@
 - [Unused Track](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/unused_track.wav)
 	- Unused track without name that is in the game code
 
+### Unrecognized Sounds
+- [23H](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/23H.wav)
+- [37H](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/37H.wav)
+- [38H](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/38H.wav)
+- [3CH](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/3CH.wav)
+- [3EH](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/3EH.wav)
+- [71H](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/71H.wav)
+- [72H](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/72H.wav)
+- [86H](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/86H.wav)
+- [87H](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/87H.wav)
+- [89H](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/89H.wav)
+- [8B](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/8B.wav)
+
 <br> <br> 
 ***
 > * Return to [Page Index](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio/#page-index).<br> 
