@@ -18,7 +18,7 @@
 </p>
 <p>
 ![Asura blade](
-        Street-Fighter-II-Gamusinos-Fighters-/assets/images/wiki/Asura Blade wiki.png
+        /assets/images/wiki/Asura Blade wiki.png
       ) 
 </p>
 <p>
