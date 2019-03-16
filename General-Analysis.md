@@ -11,9 +11,19 @@
 <p>
 1 vs 1, 2D fighting game [[1|https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior]] 
 </p>
-
+[![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/thumbnail_gameplay.jpg)](https://www.youtube.com/watch?v=6OlenbCC4WI "Street Fighter II: The World Warrior arcade Ryu Gameplay")
 ## Similar series
-<p>"Art of Fighting", "Asura blade", "The King of Fighters", "Marvel vs Capcom", "Mortal Kombat", "Tekken", "Power Instinct", "Crimson Alive", "Fatal Fury"[[3|https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres]]
+<p>
+[["Art of Fighting"](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/art%20of%20fighting%20wiki.jpg)] 
+[["Asura blade"](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Asura%20Blade%20wiki.png)] 
+[["The King of Fighters" ](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/King%20of%20fighters%20wiki.jpg)]
+[["Marvel vs Capcom"](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/MvC%20wiki.jpg)]
+[["Mortal Kombat"](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Mortal%20Kombat%20wiki.jpg)]
+[["Tekken"](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/tekken%201%20wiki.jpg)]
+[["Power Instinct"](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/power-instinct%20wiki.png)]
+[["Crimson Alive"](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/crimson%20alive%20wiki.jpg)]
+[["Fatal Fury"](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/fatal%20fury%20wiki.jpg)]
+[[3|https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres]]
 </p>
 
 ## Market positioning
