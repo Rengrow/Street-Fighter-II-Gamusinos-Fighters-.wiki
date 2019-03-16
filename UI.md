@@ -1,3 +1,8 @@
+## Page Index
+- [Workflow of menus](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI#workflow-of-menus)
+- [HUD Analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI#hud-analysis)
+- [Spritesheet of all the UI elements](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI#spritesheet-of-all-the-ui-elements)
+<br /><br />
 ## Workflow of menus
 
 ## HUD Analysis
