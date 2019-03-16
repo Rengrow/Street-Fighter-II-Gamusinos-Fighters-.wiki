@@ -7,7 +7,7 @@
 		- [User interaction](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#user-interaction)
 		- [Special Moves](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#super-motions--special-moves)
 		- [Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay-1) 
-		- [Gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#the-principles-of-street-fighter-ii) 
+		- [General gameplay](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#the-principles-of-street-fighter-ii) 
 
 <br /><br />
 
@@ -1501,7 +1501,7 @@ Chun Li's Spinning Bird Kick
 
 So, as shown with this few examples, the nuances of each type of arcade stick can prove to be important to the user experience of each player, regardless of skill level or character choice.
 
-### Gameplay
+### General gameplay
 
 Street Fighter II: the World Warrior has quite a simple game overall structure, as almost every fighting game does (specially classic 2D fighting games). In a 1v1 match in Street Fighter II, there are only 3 game elements interacting: the 2 characters controlled by the players and the scenario's boundaries. Even if playing solo on the arcade version, the game behaves the exact same way, only one of the characters is controlled via IA.
 
