@@ -7,7 +7,7 @@
 <br /><br />
 
 ## Music
-[25., 26., 27.]
+[[25|https://www.sounds-resource.com/arcade/streetfighteriicps1/sound/211/]] [[26|https://www.youtube.com/playlist?list=PL-vD6rIjXrcL5VrydkJ_u7fgPO7uqvT8W]], [[27|https://street-fighter-sprites.fandom.com/wiki/Street_Fighter_II:_The_World_Warrior/Stages]]
 
 <table>
 	<tr>
@@ -219,7 +219,7 @@
 ## FX
 
 ### Voices
-[25.]
+[[25|https://www.sounds-resource.com/arcade/streetfighteriicps1/sound/211/]]
 
 - [Announcer - 1](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_1.wav)
 	- The announcer says 1 in the countdown of the continue screen
@@ -375,7 +375,7 @@
 	- Zangief Laughs when he wins
 
 ### Effects
-[27.]
+[[27|https://street-fighter-sprites.fandom.com/wiki/Street_Fighter_II:_The_World_Warrior/Stages]]
 
 - [Barrel/Box Breaking](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/barrel_-_box_break.wav)
 	- Sounds that trigger when you hit a box or wood barrel and it breaks
