@@ -69,15 +69,6 @@ Tekken1
 Probably the most disctinct of the bunch. Sawing the first day of light in '95, it crowned himself as the most popular 3D fighting game.
 </p>
 <p>
-Power Instinct
-</p>
-<p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/power-instinctwiki.png]]
-</p>
-<p>
-Twist: Double jumping and transforming characters. Other than that, it's selling point was it's disctinct art style: combining solemnity with sparce display of humour.
-</p>
-<p>
 Crimson Alive 
 </p>
 <p>
