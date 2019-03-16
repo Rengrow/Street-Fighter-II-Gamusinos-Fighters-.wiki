@@ -1577,7 +1577,7 @@ To close up the design analysis, we'll delve a little bit on how each playable c
 
 <ul>
 
-<il>Dhalsim: the first instance of a keep-away character to ever appear in a fighting game. Extremely good projectiles in Yoga Fire and Yoga Flame, topping with far-reaching normals such as crouching mp or standing hk. Dhalsim always wants their opponents as far as possible. Dhalsim game plan should always be harrassing with projectiles and punishing his opponents attempts to jump over them. If the opponent is overly defensive due to his superior range, Dhalsim can be a lit more aggresive and attempt to close the gap in order to throw.</il>
+<il>Dhalsim: the first instance of a keep-away character to ever appear in a fighting game. Extremely good projectiles in Yoga Fire and Yoga Flame, topping with far-reaching normals such as crouching mp or standing hk. Dhalsim always wants their opponents as far as possible. Dhalsim game plan should always be harrassing with projectiles and punishing his opponents attempts to jump over them. If the opponent is overly defensive due to his superior range, Dhalsim can be a bit more aggresive and attempt to close the gap in order to throw.</il>
 
 <il>Guile: the first instance of a charge character. His more disctint move, the Sonic Boom, requires to hold back for a while in order to "charge" the move (hence the name). He's quite versatile, beign able to pressure the opponent from afar and keep his pressure at melee range (due to his hard hitting normals). Guile players should be specially aware of opponent's jump-ins, since Guile's options to punish a jump while hard-hitting and multiple, are all quite slow.</il>
 
@@ -1585,13 +1585,13 @@ To close up the design analysis, we'll delve a little bit on how each playable c
 
 <il>Blanka: Rushdown character. Always wants to be up close and personal, where his good normals can shine. In order to punish opponents trying to flee, he can perform a special move (rolling attack) to launch himself forward). To punish enemy jump-ins, he can do his most recognizable move: Electricity, a hard hitting attack with a hit box on top of his body.</il>
 
-<il>E. Honda: Slow moving, hard hitting behemoth. Large health pool but slow move and jump speed.</il>
+<il>E. Honda: Slow moving, hard hitting behemoth. Large health pool but slow move and jump speed. General game plan should be to slowly approach the opponent in order to try to put them in the corner. Can launch himself forward using sumo headbutt, in case the opponent whiffs  an attack at far-ish range.</il>
 
-<il>Ken: slightly more aggresive version of Ryu.</il>
+<il>Ryu: Archetypical fighter. While not shinning in any specific department, doesn't feel luckluster in any aspect. General Ryu gameplay revolves around controlling spacte using the hadouken and punishing the opponent whith shoryuken, should they try to jump over the projectile. With that said, Ryu's playstyle is highly adaptable.</il>
 
-<il>Ryu: archetypical fighter</il>
+<il>Ken: Slightly more aggresive version of Ryu. Does not have the unparalleled versatily of the former, but makes up for it with a faster and stronger version of the shoryuken, as well as slightly faster normals. In terms of gameplay, it plays as a flashier version of Ryu: taking slight risks here and there, trying to predict the opponent's movement. </il>
 
-<il>Zangief: grappeler.</il>
+<il>Zangief: First instance of a grappeler to ever appear in a fighting game. Largest health pool of the cast, slowest moves. Packing 3 different throws (crouch, staanding, special  move far- reaching throw), each one extremely damaging, Zangief playstile is clear and simple: pressure the opponent and make them guess if your next move is a throw or an attack. That puts them in a 50/50 situation, where guessing wrong means taking huge chunks off their health pool and guessing right only takes a nibble of Zangief's. </il>
 
 </ul>
 
