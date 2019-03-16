@@ -13,10 +13,10 @@
 </p>
 
 ## Similar series
-[![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/thumbnail_gameplay.jpg)]
+![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/thumbnail_gameplay.jpg)
 
 <p>
-[![Art of Fighting](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/art%20of%20fighting%20wiki.jpg)] Same principle of SF2, made his own twist adding a rechargable energy bar limiting super moves uses and a camera that zoomed in / put following the characters.
+![Art of Fighting](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/art of fighting wiki.jpg) Same principle of SF2, made his own twist adding a rechargable energy bar limiting super moves uses and a camera that zoomed in / put following the characters.
 </p>
 <p>
 ![Asura Blade](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Asura%20Blade%20wiki.png) Same idea, but with some sparce weapon usage and a 3-button layout instead of 6.
