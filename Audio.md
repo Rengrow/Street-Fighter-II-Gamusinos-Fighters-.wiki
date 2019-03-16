@@ -205,7 +205,7 @@ This song plays in the Continue screen whe the count down reachs 0 and appears G
 
 [44.	Ranking Display](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/ranking_display.ogg)
 
-This song plays in the when the ranking is displayed in the screen
+This song plays when the ranking is displayed in the screen
 
 ![Ranking Display Image](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ranking_display.png)
 
