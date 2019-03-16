@@ -13,6 +13,8 @@
 </p>
 
 ## Similar series
+[![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/thumbnail_gameplay.jpg)](https://www.youtube.com/watch?v=6OlenbCC4WI "Street Fighter II: The World Warrior arcade Ryu Gameplay")
+
 <p>
 ![Art of Fighting](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/art%20of%20fighting%20wiki.jpg) Same principle of SF2, made his own twist adding a rechargable energy bar limiting super moves uses and a camera that zoomed in / put following the characters.
 </p>
