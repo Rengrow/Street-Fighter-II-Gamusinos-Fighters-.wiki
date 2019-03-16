@@ -460,8 +460,6 @@
 - [Unused Track](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/unused_track.wav)
 	- Unused track without name that is in the game code
 
-## Individual links to all the files
-
 <br> <br> 
 ***
 > * Return to [Page Index](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Audio/#page-index).<br> 
