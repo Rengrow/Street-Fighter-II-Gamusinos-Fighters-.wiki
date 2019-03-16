@@ -15,14 +15,32 @@
 ## Similar series
 <p>
 ![Art of Fighting](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/art%20of%20fighting%20wiki.jpg) 
+</p>
+<p>
 ![Asura blade](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Asura%20Blade%20wiki.png) 
+</p>
+<p>
 ![The King of Fighters](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/King%20of%20fighters%20wiki.jpg)
+</p>
+<p>
 ![Marvel vs Capcom](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/MvC%20wiki.jpg)
+</p>
+<p>
 ![Mortal Kombat](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Mortal%20Kombat%20wiki.jpg)
+</p>
+<p>
 ![Tekken](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/tekken%201%20wiki.jpg)
+</p>
+<p>
 ![Power Instinct](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/power-instinct%20wiki.png)
+</p>
+<p>
 ![Crimson Alive](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/crimson%20alive%20wiki.jpg)
+</p>
+<p>
 ![Fatal Fury](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/fatal%20fury%20wiki.jpg)
+</p>
+<p>
 [[3|https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres]]
 </p>
 
