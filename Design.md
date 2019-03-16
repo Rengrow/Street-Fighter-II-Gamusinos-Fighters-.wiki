@@ -1387,10 +1387,10 @@ Unique moves: Spinning Piledriver
 ## Gameplay
 
 ### Controls
-<em>Street fighter 2: The World Warrior</em> first appeared back in 1991, serving as one of the cornerstones of the “fighting game” revolution than took arcades by storm in the late 80s, early 90s era. As a clear consequence of that, the device players used to play the game was an arcade stick, which was inserted itself on a arcade cabinet. Later on 1992, an adaptation was released for Super Nintendo, slightly changing how the player interacted with he game. Further away from that period, the game has been re-mastered multiple times, hitting the latest instalment in 2017, with a Nintendo Switch adaptation. In this explanation, we'll delve specifically into the arcade stick variant of the controls, since it's both the original and the intended way to experience the game.
+<em>Street fighter 2: The World Warrior</em> first appeared back in 1991 (11), serving as one of the cornerstones of the “fighting game” revolution than took arcades by storm in the late 80s, early 90s era. As a clear consequence of that, the device players used to play the game was an arcade stick, which was inserted itself on a arcade cabinet (13). Later on 1992, an adaptation was released for Super Nintendo (11,14), slightly changing how the player interacted with he game. Further away from that period, the game has been re-mastered multiple times, hitting the latest instalment in 2017, with a Nintendo Switch adaptation (11). In this explanation, we'll delve specifically into the arcade stick variant of the controls, since it's both the original and the intended way to experience the game.
 
 #### General Layout
-![6 buttons arcade stick layout](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Stick_wiki.png)
+![6 buttons arcade stick layout](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Stick_wiki.png) (16)
 
 
 First, we'll start with the basics of how an arcade stick is structured. Then, we'll discuss how that layout affects directly the playability of the game. 
@@ -1405,18 +1405,18 @@ We will use a street fighter 2 arcade stick for the sake of consistency, but the
         <li>Medium kick, mk or forward</li>
         <li>Hard kick, hk or roundhouse</li>
 </ol>
-With the directional stick, players control their characters movement, while the 6 buttons on the right are used to input an array of different attacks. As we're going to see in the next chapter, special moves might require a combination of both directional moves and button inputs to be executed.
+With the directional stick, players control their characters movement, while the 6 buttons on the right are used to input an array of different attacks (21.). As we're going to see in the next chapter, special moves might require a combination of both directional moves and button inputs to be executed.
 
 #### User interaction
 In a classic arcade stick, we see a classic motif shared between multiple gaming devices: one hand controls general directional movement while the other handles different actions.
 
 So, how can the different aspects of the arcade stick impact gameplay? We'll go in order one by one:
 
-Starting with the directional stick, there are 2 main properties that affect gameplay: the gate and the grip. The gate is the piece of plastic of metal that is located beneath the stick itself, serving a double purpose:  lock it into motion, preventing it from moving freely without the player's action and limiting the are in which the stick can be moved.  
+Starting with the directional stick, there are 2 main properties that affect gameplay: the gate and the grip (15, 19). The gate is the piece of plastic of metal that is located beneath the stick itself, serving a double purpose:  lock it into motion, preventing it from moving freely without the player's action and limiting the are in which the stick can be moved.  
 
-![Average Arcade Gate ](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/gate_wiki.jpg)
+![Average Arcade Gate ](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/gate_wiki.jpg) (17.)
 
-Back in 1991, there were 2 types of gate: square gates (the originals, made in Japan) and the octagonal gates (found later in the USA/EU adaptation of the arcade game, following the typical occidental manufacture of arcades).
+Back in 1991, there were 2 types of gate: square gates (the originals, made in Japan) and the octagonal gates (found later in the USA/EU adaptation of the arcade game, following the typical occidental manufacture of arcades). (15.)
 
 ![The main two types of gates](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/gates_types_wiki.png)
 
@@ -1429,23 +1429,23 @@ Square gate: the original Japanese type of gate presents the user with a perfect
 The square gate presents only one main disadvantage: it's equal distribution of area makes it quite easy to “slip” into an undesired region if the input is not accurate. Although an experienced player would not find that a problem, the average player does not have an extremely precise control of his hand motions, thus easily making input mistakes. This is terrible from a user experience point of view: the player thought to do something, did input something “close enough” (in their eyes, good enough) and the character did not perform the desired action. If we add that already frustrating experience to the fact that fighting games are designed so players can punish their opponents mistakes, we see how terrible of a problem this becomes. Not only the player is angry since he thinks “the stick did not respond correctly to my inputs”, but he has to see how his opponent further punishes him by having a “free” round of attack.
 
 
-<em>Side note: Most professional players use a square gate, since the main disadvantage of that one is negated once the player has sharpened his skills enough. In fact, there is quite a famous anecdote regarding gates and 2 professional players: Daigo Umehara and Alex Valle. The first time Daigo leaved Japan to compete in America, he was quite afraid to face Valle, since he heard from fellow players all around the world speak highly of him. However, once the match started, he noticed Valle was going to use a octagonal American gate. From that moment, he says he was certain he could defeat him, since he regarded those type of gates (never seen in Japanese arcades) to be quite impractical and a sign of lack of finesse.</em>
+<em>Side note: Most professional players use a square gate, since the main disadvantage of that one is negated once the player has sharpened his skills enough. In fact, there is quite a famous anecdote regarding gates and 2 professional players: Daigo Umehara and Alex Valle. The first time Daigo leaved Japan to compete in America, he was quite afraid to face Valle, since he heard from fellow players all around the world speak highly of him. However, once the match started, he noticed Valle was going to use a octagonal American gate. From that moment, he says he was certain he could defeat him, since he regarded those type of gates (never seen in Japanese arcades) to be quite impractical and a sign of lack of finesse. (18.)</em>
 
-<em>Side note: On modern times, some Korean arcade sticks manufacturers have started designing round gates, also known as “gateless”, since for a lack of a better name, no gate is used in the structure of the stick, allowing complete free movement.</em>
+<em>Side note: On modern times, some Korean arcade sticks manufacturers have started designing round gates, also known as “gateless”, since for a lack of a better name, no gate is used in the structure of the stick, allowing complete free movement. (18.)</em>
 
-The second attribute of the directional stick is the grip. Here, we see again 2 distinct model, one present in Japan and another one for EU/USA. The Japanese grip is quite a bit shorter than it's counterpart, topped with a sphere. The American stick is a bit bigger, topped with a rubber bat that descends all the way down to the middle of the stick itself.
+The second attribute of the directional stick is the grip. Here, we see again 2 distinct model, one present in Japan and another one for EU/USA. The Japanese grip is quite a bit shorter than it's counterpart, topped with a sphere. The American stick is a bit bigger, topped with a rubber bat that descends all the way down to the middle of the stick itself.(15., 19.)
 
 ![The two main types of sticks](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/tops_wiki.jpg)
 
-Bluntly put, the Japanese grip is commonly regarded as flat out better. It's smaller, thus needing less movement to input the same commands than it's American counterpart. In addition, the grip of the hand itself around the stick is noticeably smoother in the Japanese version. This is direct consequence of it's spherical form, that allows the player to grab it in quite a different plethora of ways. Here, I'll present the most common ways of grabbing the stick, and whether or not such grip is possible using each type of stick.
+Bluntly put, the Japanese grip is commonly regarded as flat out better. It's smaller, thus needing less movement to input the same commands than it's American counterpart. In addition, the grip of the hand itself around the stick is noticeably smoother in the Japanese version. This is direct consequence of it's spherical form, that allows the player to grab it in quite a different plethora of ways. Here, I'll present the most common ways of grabbing the stick, and whether or not such grip is possible using each type of stick. (19.)
 
-![Most usual grip positions](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Grip_types_Wiki.png)
+![Most usual grip positions](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Grip_types_Wiki.png) (19.)
 
 However, if already used at one grip doable on an American stick, the difference is small enough so a player might prefer to stick to a familiar American stick rather than start getting used all the way up from zero with a Japanese stick. However, other than for “legacy purposes” or particular feel-driven opinion, there is no reason why anyone should use a American grip over a Japanese one.
 
 Moving from the direction stick to the buttons, we find one major factor that defines them.
 
-Addressing first the elephant in the room, the main characteristic that defines a button is its resistance. As a repeating trend, we find again two versions: the Japanese one, which presents buttons with almost zero resistance and the American one, which pack quite a punch.
+Addressing first the elephant in the room, the main characteristic that defines a button is its resistance. As a repeating trend, we find again two versions: the Japanese one, which presents buttons with almost zero resistance and the American one, which pack quite a punch. (15.)
 
 
 Soft resistance buttons offer one major and obvious benefit: it's faster to press them. As an added bonus, they return faster to a neutral position, making them faster to press multiple times (something extremely beneficial in performing certain special moves, as Chun Li's Lightning legs). However, this advantage comes at a cost: their weak resistance makes it so they can be easily unintentionally pushed. As a consequence, when playing with this kind of buttons, the fingers can't be resting directly on the buttons, begin thus forced to be held ever so slightly above them. Keeping this “hovering finger” stance for a long period of time puts quite a strain on the hand, thus handicapping the player's action. In larger sessions of gaming (or in a tournament setting, where it is normal to face multiples best of threes in a row, topping at best of 5s or best of 7s finals) this can prove to be fatal.
@@ -1453,11 +1453,11 @@ Soft resistance buttons offer one major and obvious benefit: it's faster to pres
 On the other end of the spectrum, hard resistance buttons have one major downside and quite a few perks. Obviously, the more resistance they have, the harder they are to press, making the whole motion slower. So, what do they offer in return? Two main things: first, the whole hand can easily rest on the layout without miss-pressing any buttons. In that state, no restrain is put on the hand and the position is easily maintained for hours. As a secondary benefit, the buttons offer a characteristic distinct feel when they are pressed and when they are released. This distinction is crucial if the player tries to pull off some advanced moves using Negative Edge (further explained in gameplay, this technique allows players to input commands both at button press and button release).
 
 <em>
-Side note: The fact that the American buttons make sound once pressed is known to have caused some curious situations in tournament play. There, some players are known to react to the sound of the enemy buttons before the in game animation starts, thus giving them a slight edge (although almost negligible, it is known that humans react faster to sound than to images). As a countermeasure, some players were known to purposely press buttons at random times just to throw off their opponents. Such practice can be seen in the legendary Evo moment 37. While Daigo Umehara is trying to concentrate on the game, his adversary, Justin Wong, furiously presses the buttons on his arcade stick so the sound throws off Daigo's timing. The video can be found at [Evo Moment 37](https://www.youtube.com/watch?v=JzS96auqau0) and, focusing on Justin Wong at 0:30, one can see such practice begin used.
+Side note: The fact that the American buttons make sound once pressed is known to have caused some curious situations in tournament play. There, some players are known to react to the sound of the enemy buttons before the in game animation starts, thus giving them a slight edge (although almost negligible, it is known that humans react faster to sound than to images). As a countermeasure, some players were known to purposely press buttons at random times just to throw off their opponents. Such practice can be seen in the legendary Evo moment 37. While Daigo Umehara is trying to concentrate on the game, his adversary, Justin Wong, furiously presses the buttons on his arcade stick so the sound throws off Daigo's timing. The video can be found at [Evo Moment 37](https://www.youtube.com/watch?v=JzS96auqau0) and, focusing on Justin Wong at 0:30, one can see such practice begin used. (20.)
 </em>
 
 #### Super Motions / Special Moves
-While special moves will be addressed from a gameplay perspective it's important to understand why their use and attributes are directly in relation with how they are executed. To show such relations, we will address a few moves previously mentioned in this section, plus a few more, and explain the relation between the type of stick at use and the hand motion needed to execute them. Beware, the examples shown below are just a  representation, as similar instances happen multiple times in each character.
+While special moves will be addressed from a gameplay perspective it's important to understand why their use and attributes are directly in relation with how they are executed. To show such relations, we will address a few moves previously mentioned in this section, plus a few more, and explain the relation between the type of stick at use and the hand motion needed to execute them. Beware, the examples shown below are just a  representation, as similar instances happen multiple times in each character (21.).
 
 <ul>
 Chun Li's Spinning Bird Kick
@@ -1503,7 +1503,7 @@ So, as shown with this few examples, the nuances of each type of arcade stick ca
 
 ### General gameplay
 
-Street Fighter II: the World Warrior has quite a simple game overall structure, as almost every fighting game does (specially classic 2D fighting games). In a 1v1 match in Street Fighter II, there are only 3 game elements interacting: the 2 characters controlled by the players and the scenario's boundaries. Even if playing solo on the arcade version, the game behaves the exact same way, only one of the characters is controlled via IA.
+Street Fighter II: the World Warrior has quite a simple game overall structure, as almost every fighting game does (specially classic 2D fighting games) (11., 21.). In a 1v1 match in Street Fighter II, there are only 3 game elements interacting: the 2 characters controlled by the players and the scenario's boundaries. Even if playing solo on the arcade version, the game behaves the exact same way, only one of the characters is controlled via IA (12.).
 
 With that said, let's talk about the elements present in Street Fighter 2:
 ![Game elements](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Figting_game_elements.png)
@@ -1536,7 +1536,7 @@ Beyond that, there are no more gameplay elements in play (besides the scenario i
 ### The principles of Street Fighter II
 With all the information we have now, we're ready to begin to talk about how the player is supposed to play. In other words, how can the player reach Intentionality.
 
-First thing is understanding which are the player's options at any given time:
+First thing is understanding which are the player's options at any given time: (21.)
 <ol>
 <li> Attack</li>
 <ol>
@@ -1573,7 +1573,7 @@ In order to understand how a game of SFII is meant to be played we need only con
 
 So, we now know how a match of SF2 is supposed to look like: two players trying to position themselves in a way they have tactical advantage, with the intent to use that advantage to reduce their opponent's HP to zero before their own HP does.
 
-To close up the design analysis, we'll delve a bit on each playable character's gameplay.
+To close up the design analysis, we'll delve a bit on each playable character's gameplay (11., 21.).
 
 <ul>
 
