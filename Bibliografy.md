@@ -23,26 +23,27 @@
 18. <https://www.youtube.com/watch?v=fxCAsKdvj0U>
 19. <http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/>
 20. <https://www.youtube.com/watch?v=JzS96auqau0>
+21. <http://wiki.shoryuken.com/Street_Fighter_2:_The_World_Warrior>
 
 ## UI
 
-21. <https://www.spriters-resource.com/arcade/streetfighter2/>
-22. <http://dsarena.free.fr/mugenlight/stages.php?refGame=1>
-23. <https://mugenarchive.com/forums/downloads.php>
+22. <https://www.spriters-resource.com/arcade/streetfighter2/>
+23. <http://dsarena.free.fr/mugenlight/stages.php?refGame=1>
+24. <https://mugenarchive.com/forums/downloads.php>
 
 ## Audio
 
-24. <https://www.sounds-resource.com/arcade/streetfighteriicps1/sound/211/>
-25. <https://www.youtube.com/playlist?list=PL-vD6rIjXrcL5VrydkJ_u7fgPO7uqvT8W>
-26. <https://street-fighter-sprites.fandom.com/wiki/Street_Fighter_II:_The_World_Warrior/Stages>
-27. <http://www.vgmuseum.com/end/arcade/a/streetryu.htm>
+25. <https://www.sounds-resource.com/arcade/streetfighteriicps1/sound/211/>
+26. <https://www.youtube.com/playlist?list=PL-vD6rIjXrcL5VrydkJ_u7fgPO7uqvT8W>
+27. <https://street-fighter-sprites.fandom.com/wiki/Street_Fighter_II:_The_World_Warrior/Stages>
+28. <http://www.vgmuseum.com/end/arcade/a/streetryu.htm>
 
 ## Art
-28. <https://www.spriters-resource.com/arcade/streetfighter2/>
-29. <https://mega.nz/#!IUE2UBxT!UDFi0rQKKbVreJ7_Ppm-lBNctQSkhC-gVrRBVyvqjnc>
-30. <https://streetfighter.fandom.com/wiki/Chun-Li/Gallery>
-31. <https://streetfighter.fandom.com/wiki/Ryu/Gallery>
-32. <https://streetfighter.fandom.com/wiki/Zangief/Gallery#SFTM>
+29. <https://www.spriters-resource.com/arcade/streetfighter2/>
+30. <https://mega.nz/#!IUE2UBxT!UDFi0rQKKbVreJ7_Ppm-lBNctQSkhC-gVrRBVyvqjnc>
+31. <https://streetfighter.fandom.com/wiki/Chun-Li/Gallery>
+32. <https://streetfighter.fandom.com/wiki/Ryu/Gallery>
+33. <https://streetfighter.fandom.com/wiki/Zangief/Gallery#SFTM>
 
 <br> <br> 
 ***
