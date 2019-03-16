@@ -14,7 +14,35 @@ If it so happens that a second player is added, the game will stop wherever it m
 
 The in-game user interphase is structured the same for each battle, starring in the left side the main player or player one, and the machine or the second player on the right. The only feature that depends on the amount of player is the amount of points of each one, and the indicator of which points have each player. If only one is using the controls, it will appear a “1P” and the points on the right at the left side, while in the right side it will simply show “Insert coin” blinking. If there were two players, the “Insert coin” would disappear and be substituted by a “2P” with the corresponding points on the right. In between both scores there is a “HI”, which is the highest score reached. Those will appear on the top of the screen, just above the life bars (yellow means life left, red means life missing; when one of those reaches the “KO” letters, the character loses). Just under the “KO” sign there is the time left, which when reaching zero, gives the win to the player with the most life left. At the extreme side of the respective character (left for the first player, right for the second), under the life bar, there is the name of the character the player is using. If either has already won one round, a sign of victory (a hand shaping the letter “v”) appears right at the respective side of the life bar. The rest of the space is empty to permit more visibility and liberty to the player, in order to make the gameplay the more dynamic. Finally, when starting a battle, the countdown, "Fight!" and amount of battles done also appears on screen.
 
-![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/thumbnail_gameplay.jpg)
+
+With that said, let's talk about the elements present in Street Fighter 2:
+![Game elements](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Figting_game_elements.png)
+
+<ol>
+<li>Characters fighting</li>
+<li>Character's names</li>
+<li>Rounds won by each player</li>
+<li>Remaining health bar (+ stun gauge, hidden to the player)</li>
+<li>Round time remaining</li>
+<li>Score</li>
+</ol>
+
+<ol>
+<li> In every match of Street Fighter II, there are two (and only two) fighters in the scene, each one controlled by one player. The main goal of the game is to defeat your opponent in a first-to-two environment.</li>
+
+<li> The name of the character appears below it's health bar, so it's easy to keep track of which one belongs to each character.</li>
+
+<li> A small hand doing the victory sign appears if that player has won one round, so you can check at first glance if you're in danger of losing the game, should you lose the round.</li>
+
+<li> The big yellow bar turns to red as you get hit, showing in a proportional manner how many HP you have left. Should your bar get to 0 before your opponents, you would lose the round. Another game mechanic tied to the health is the stun, as each attack you receive does both health damage and stun damage. Once your stun bar fills up, you get fully paralyzed and unable to move for a short period of time or until hit. This “stun meter” resets to 0 after a character-dependent period of time has passed without being hit.</li>
+
+<li> Shows how many seconds remaining there are in the round. Should it hit 0 before any health bar reaches 0, the character with more health remaining is declared the winner of said round. If such value is equal, the game assigns both characters a win (tie).</li>
+
+<li>. Inside the match the score is irrelevant, serving just as a living testament of the arcade era, where most games were single player and the rankings were in fact determined by score. However, it increases as you perform different actions, adding up between consecutive matches (if playing solo on the arcade mode).</li>
+</ol>
+
+Beyond that, there are no more gameplay elements in play (besides the scenario itself, which we shall cover in “spacing”).
+
 
 ## Spritesheet of all the UI elements
 
