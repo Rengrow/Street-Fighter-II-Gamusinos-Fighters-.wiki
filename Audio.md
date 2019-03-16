@@ -7,6 +7,7 @@
 <br /><br />
 
 ## Music
+[25., 26., 27.]
 
 <table>
 	<tr>
@@ -218,6 +219,7 @@
 ## FX
 
 ### Voices
+[25.]
 
 - [Announcer - 1](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/voices/announcer_1.wav)
 	- The announcer says 1 in the countdown of the continue screen
@@ -373,6 +375,7 @@
 	- Zangief Laughs when he wins
 
 ### Effects
+[27.]
 
 - [Barrel/Box Breaking](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/sfx/effects/barrel_-_box_break.wav)
 	- Sounds that trigger when you hit a box or wood barrel and it breaks
