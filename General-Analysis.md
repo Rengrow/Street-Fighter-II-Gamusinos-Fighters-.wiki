@@ -14,31 +14,31 @@
 
 ## Similar series
 <p>
-![Art of Fighting]( https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/art%20of%20fighting%20wiki.jpg )
+![Art of Fighting](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/art%20of%20fighting%20wiki.jpg) Same principle of SF2, made his own twist adding a rechargable energy bar limiting super moves uses and a camera that zoomed in / put following the characters.
 </p>
 <p>
-![Asura Blade](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Asura%20Blade%20wiki.png)
+![Asura Blade](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Asura%20Blade%20wiki.png) Same idea, but with some sparce weapon usage and a 3-button layout instead of 6.
 </p>
 <p>
-![The King of Fighters](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/King%20of%20fighters%20wiki.jpg)
+![The King of Fighters](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/King%20of%20fighters%20wiki.jpg) Crossover of Art of fighting and Fatal Fury. Adds both mechanics and characters from both games in a extremly succesfull combination. The series still endures today. 
 </p>
 <p>
-![Marvel vs Capcom](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/MvC%20wiki.jpg)
+![Marvel vs Capcom](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/MvC%20wiki.jpg) First seen in X-men vs Street Fighter in '96, it's a street fighter game with 2 characters for player at the same time. Focuses in team mechanics and assists.
 </p>
 <p>
-![Mortal Kombat](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Mortal%20Kombat%20wiki.jpg)
+![Mortal Kombat](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Mortal%20Kombat%20wiki.jpg) 5 buttons, gameplay extremely similar to Street Fighter (with some extremely minor twists). Oddly enough, it's most famous innovation 8and selling point) is a mechanic that only comes into play once the match is over: the fatality. A cinematic-ish way to finnish your opponent once it's defeated.
 </p>
 <p>
-![Tekken](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/tekken%201%20wiki.jpg)
+![Tekken](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/tekken%201%20wiki.jpg) Probably the most disctinct of the bunch. Sawing the first day of light in '95, it crowned himself as the most popular 3D fighting game.
 </p>
 <p>
-![Power Instinct](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/power-instinct%20wiki.png)
+![Power Instinct](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/power-instinct%20wiki.png) Twist: Double jumping and transforming characters. Other than that, it's selling point was it's disctinct art style: combining solemnity with sparce display of humour.
 </p>
 <p>
-![Crimson Alive](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/crimson%20alive%20wiki.jpg)
+![Crimson Alive](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/crimson%20alive%20wiki.jpg): late installment of the formula, appearing first in 2003. 6 button layout, focused in resource (energy) managment in order to both perform and avoid special moves.
 </p>
 <p>
-![Fatal Fury](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/fatal%20fury%20wiki.jpg)
+![Fatal Fury](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/fatal%20fury%20wiki.jpg) Street fighter replica with one major disctinction: the fight takes place on two different X axis. The players are able to move between them in order to avoid the opponent for a while.
 </p>
 <p>
 [[3|https://en.wikipedia.org/wiki/List_of_fighting_games#Sports/fighting_game_subgenres]]
