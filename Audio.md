@@ -36,7 +36,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/japan_r_1.ogg">05.	Japan (Ryu) I</a></td>
-		<td rowspan="2">These songs plays in the Ryu stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Ryu stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ryu_stage.png" alt="Ryu Stage Image" /></td>
 	</tr>
 	<tr>
@@ -49,7 +49,7 @@
 	</tr>	
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/brazil_1.ogg">08.	Brazil (Blanka) I</a></td>
-		<td rowspan="2">These songs plays in the Blanka stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Blanka stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/blanka_stage.png" alt="Blanka Stage Image" /></td>
 	</tr>
 	<tr>
@@ -57,7 +57,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/usa_g_1.ogg">10.	U.S.A. (Guile) I</a></td>
-		<td rowspan="2">These songs plays in the Guile stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Guile stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/guile_stage.png" alt="Guile Stage Image" /></td>
 	</tr>
 	<tr>
@@ -65,7 +65,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/china_1.ogg">12.	China (Chun Li) I</a></td>
-		<td rowspan="2">These songs plays in the Chun Li stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Chun Li stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/chunLi_stage.png" alt="Chun Li Stage Image" /></td>
 	</tr>
 	<tr>
@@ -83,7 +83,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/japan_h_1.ogg">16.	Japan (E. Honda) I</a></td>
-		<td rowspan="2">These songs plays in the E. Honda stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the E. Honda stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/honda_stage.png" alt="E. Honda Stage Image" /></td>
 	</tr>
 	<tr>
@@ -91,7 +91,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/usa_k_1.ogg">18.	U.S.A. (Ken) I</a></td>
-		<td rowspan="2">These songs plays in the Ken stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Ken stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ken_stage.png" alt="Ken Stage Image" /></td>
 	</tr>
 	<tr>
@@ -99,7 +99,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/ussr_1.ogg">20.	U.S.S.R. (Zangief) I</a></td>
-		<td rowspan="2">These songs plays in the Zangief stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Zangief stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/zangief_stage.png" alt="Zangief Stage Image" /></td>
 	</tr>
 	<tr>
@@ -107,7 +107,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/india_1.ogg">22.	India (Dhalsim) I</a></td>
-		<td rowspan="2">These songs plays in the Dhalsim stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Dhalsim stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/dhalsim_stage.png" alt="Dhalsim Stage Image" /></td>
 	</tr>
 	<tr>
@@ -115,7 +115,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/usa_b_1.ogg">24.	U.S.A. (Balrog) I</a></td>
-		<td rowspan="2">These songs plays in the Balrog stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Balrog stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/balrog_stage.png" alt="Balrog Stage Image" /></td>
 	</tr>
 	<tr>
@@ -123,7 +123,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/spain_1.ogg">26.	Spain (Vega) I</a></td>
-		<td rowspan="2">These songs plays in the Vega stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Vega stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/vega_stage.png" alt="Vega Stage Image" /></td>
 	</tr>
 	<tr>
@@ -131,7 +131,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/thailand_s_1.ogg">28.	Thailand (Sagat) I</a></td>
-		<td rowspan="2">These songs plays in the Sagat stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the Sagat stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/sagat_stage.png" alt="Sagat Stage Image" /></td>
 	</tr>
 	<tr>
@@ -139,7 +139,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/thailand_b_1.ogg">30.	Thailand (M. Bison) I</a></td>
-		<td rowspan="2">These songs plays in the M. Bison stage, the number 1, is the track of the first round and the second is the second and third round</td>
+		<td rowspan="2">These songs plays in the M. Bison stage, the number 1, is the default track of the stage and the second is when one of the fighters have low life</td>
 		<td rowspan="2"><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/mBison_stage.png" alt="M. Bison Stage Image" /></td>
 	</tr>
 	<tr>
