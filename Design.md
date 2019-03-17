@@ -25,6 +25,323 @@ However, its interesting the fact that the AI is oversimplified, consisting of b
 
 The first seven levels consist on battle against the playable characters, excluding the one the player is using. The order in which those happen is completely irrelevant, since at the end of the day, they must all be fought. When defeating all playable characters consecutively, the game throws at the player the four NPC bosses in consecutive, separate battles, as the other ones were. Interestingly enough, the AI has scripted how to react to each type of move independently to the enemy they are fighting against, and every enemy you fight against has the same AI, so the difficulty (apart from the approach the player takes to each fighter, depending on the kind of fighter they chose) doesn't change from the first to the last opponent [[11|https://streetfighter.fandom.com/wiki/Street_Fighter_series]], [[12|https://sf2platinum.wordpress.com/2017/01/20/the-ai-engine/]].
 
+### Frame Tables 
+Frame information corresponding to each move in Collision Boxes
+Ryu
+Standing LP:
+Damage	6	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	Yes
+Special Cancel	Yes
+Frame Advantage	+6
+Frame Count	2	4	4	1
+Simplified	1+2	4	5
+
+Standing MP:
+Damage	16	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+10
+Frame Count	1	2	4	3	3	1
+Simplified	1+3	4	
+
+Standing HP:
+Damage	26	S
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-6
+Frame Count	3	2	6	10	12	1
+Simplified	1+5	6	23
+
+Standing LK:
+Damage	8	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	Yes
+Special Cancel	No
+Frame Advantage	+3
+Frame Count	3	3	8	4	1
+Simplified	1+6	8	5
+
+Standing MK:
+Damage	16	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+1
+Frame Count	5	6	12	6	1
+Simplified	1+11	12	7
+
+Standing HK:
+Damage	22	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-2
+Frame Count	2	4	8	10	7
+Simplified	2+1	12	17
+Close Standing Normals
+
+Close Standing LP:
+Damage	6	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	Yes
+Special Cancel	Yes
+Frame Advantage	+6
+Frame Count	1+2	4	5
+
+Close Standing MP:
+Damage	16	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+2
+Frame Count	1	2	2	6	4	3	4
+Simplified	1+3	2	17
+
+Close Standing HP:
+Damage	22	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	-8
+Frame Count	3	2	6	10	13
+Simplified	1+3	8	23
+
+Close Standing LK:
+Damage	8	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	Yes
+Special Cancel	Yes
+Frame Advantage	+5
+Frame Count	2	3	6	3	1
+Simplified	1+5	6	4
+
+Close Standing MK:
+Damage	16	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+6
+Frame Count	2	1	6	4	4	1
+Simplified	1+3	6	9
+
+Close Standing HK:
+Damage	24,6	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+8
+Frame Count	3	4	8	4	10	1
+Simplified	1+7	12	11
+Crouching Normals
+
+Crouching LP:
+Damage	6	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	Yes
+Special Cancel	Yes
+Frame Advantage	+6
+Frame Count	2	4	4	1
+Simplified	1+2	4	5
+
+Crouching MP:
+Damage	14	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+10
+Frame Count	1	2	4	3	3	1
+Simplified	1+3	4	7
+
+Crouching HP:
+Damage	22	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	-11
+Frame Count	3	3	8	10	12	1
+Simplified	1+3	11	23
+
+Crouching LK:
+Damage	6	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	Yes
+Special Cancel	Yes
+Frame Advantage	+6
+Frame Count	2	4	4	1
+Simplified	1+2	4	5
+
+Crouching MK:
+Damage	14	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+6
+Frame Count	1	2	6	4	4	1
+Simplified	1+3	6	9
+
+Crouching HK:
+Damage	22	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+2
+Frame Count	3	6	6	8	11
+Simplified	1+3	6	25
+Aerial Normals
+
+Neutral Jumping LP:
+Damage	10	
+Stun	1~7
+Stun Timer	40
+Frame Count	2	∞
+
+Diagonal Jumping LP:
+Damage	8	
+Stun	1~7
+Stun Timer	40
+Frame Count	2	∞
+
+Neutral/Diagonal Jumping MP:
+Damage	16	
+Stun	5~11
+Stun Timer	50
+Frame Count	2	2	20	4	4	4	∞
+Simplified	4	20	∞
+
+Neutral Jumping HP:
+Damage	24	
+Stun	11~17
+Stun Timer	60
+Frame Count	2	2	20	4	4	4	∞
+Simplified	4	20	∞
+Diagonal Jumping HP:
+Damage	22	
+Stun	11~17
+Stun Timer	60
+Frame Count	2	2	8	4	4	4	∞
+Simplified	4	8	∞
+
+Neutral Jumping LK:
+Damage	10	
+Stun	1~7
+Stun Timer	40
+Frame Count	3	40	∞
+
+Diagonal Jumping LK:
+Damage	8	
+Stun	1~7
+Stun Timer	40
+Frame Count	2	3	∞
+Simplified	5	∞
+
+Neutral Jumping MK:
+Damage	16	
+Stun	5~11
+Stun Timer	50
+Frame Count	5	13	6	6	∞
+Simplified	5	13	∞
+
+Diagonal Jumping MK:
+Damage	16	
+Stun	5~11
+Stun Timer	50
+Frame Count	2	3	13	3	3	3	∞
+Simplified	5	13	∞
+
+Neutral Jumping HK:
+Damage	24	
+Stun	11~17
+Stun Timer	60
+Frame Count	2	4	4	3	3	3	∞
+Simplified	2	8	∞
+
+Diagonal Jumping HK:
+Damage	22	
+Stun	11~17
+Stun Timer	60
+Frame Count	2	3	7	3	3	3	∞
+Simplified	5	7	∞
+
+Seoi Nage: (←/→ + HP) and Tomoe Nage: (←/→ + HK)
+Damage	32	
+Duration	130
+Stun	7~13
+Stun Timer	100
+Range (from axis)	48
+Range advantage	19
+Special 
+Hadoken: (↓↘→ + P)
+Startup:
+Frame Count	2	6	1	1
+Active:
+LP version:
+Damage	12	
+Stun	13~19
+Stun Timer	120
+Frame Advantage	-
+Frame Count	1	1	2	2..
+Simplified	40
+MP version:
+Damage	14	
+Stun	13~19
+Stun Timer	120
+Frame Advantage	-
+Frame Count	1	1	2	2..
+Simplified	40
+HP version:
+Damage	16	
+Stun	13~19
+Stun Timer	120
+Frame Advantage	-
+Frame Count	1	1	2	2..
+Simplified	40
+
+Shoryuken: →↓↘ + Punch
+Startup:
+Damage	32	
+Stun	13~19
+Stun Timer	120
+Frame Advantage	-18/-26/-40
+Jab	4	4	14	6	11	5
+Strong	4	4	22	6	14	5
+Fierce	4	4	26	6	21	5
+
+Tatsumaki Senpuu Kyaku: ↓↙← + Kick
+Startup:
+Damage	22	
+Stun	13~19
+Stun Timer	120
+Frame Advantage	-1
+Frame Count	4	4	3
+Active:
+Frame Count	3	3	3	3
+Short: 1 Time
+Foward: 2 Times
+Rounhouse: 3 Times 
+Recovery:
+Frame Count	4	4	4	0
+
 ### Collision boxes:
 [[21|http://wiki.shoryuken.com/Street_Fighter_2:_The_World_Warrior]]
 
