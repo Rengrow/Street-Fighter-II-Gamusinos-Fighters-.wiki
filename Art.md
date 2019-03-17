@@ -14,6 +14,17 @@ Street Fighter II: The World Warrior had considerably detailed graphics for what
 [[29|https://www.spriters-resource.com/arcade/streetfighter2/]], [[30|https://mega.nz/#!IUE2UBxT!UDFi0rQKKbVreJ7_Ppm-lBNctQSkhC-gVrRBVyvqjnc]]
 
 <img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ryu_stage.png" alt="Ryu Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ken_stage.png" alt="Ken Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/chunLi_stage.png" alt="Chun Li Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/blanka_stage.png" alt="Blanka Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/zangief_stage.png" alt="Zangief Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/honda_stage.png" alt="E. Honda Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/guile_stage.png" alt="Guile Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/dhalsim_stage.png" alt="Dhalsim Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/vega_stage.png" alt="Vega Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/balrog_stage.png" alt="Balrog Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/mBison_stage.png" alt="M. Bison Stage Image" />
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/sagat_stage.png" alt="Sagat Stage Image" />
 
 <br> <br> 
 ***
