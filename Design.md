@@ -17,8 +17,8 @@
 	- [Controls](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#controls)
 		- [User interaction](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#user-interaction)
 		- [Special Moves](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#super-motions--special-moves)
-		- [Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay-1) 
-		- [General gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#the-principles-of-street-fighter-ii) 
+	- [Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay-1) 
+	- [General gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#the-principles-of-street-fighter-ii) 
 
 <br /><br />
 
