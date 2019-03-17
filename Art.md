@@ -71,7 +71,7 @@ A military base of the EEUU. Some militar collegues of Guile can be seen in the 
 
 Dhalsim's Stage / Maharaja's Palace <br/>
 <img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/dhalsim_stage.png" alt="Dhalsim Stage Image" /> <br/>
-No interactable items. A picture of the hindu deity Ganesha can be found in the distance, referencing Dhalsim's offical religion (Hindu). By far, the most disctint trait of the stage are the multiple elephants found within, which will constantly raise their trunks and make a disctint sound.<br/>
+No interactable items. A picture of the hindu deity Ganesha can be found in the distance, referencing India's offical religion (hinduism). By far, the most disctint trait of the stage are the multiple elephants found within, which will constantly raise their trunks and make a disctint sound.<br/>
 
 Vega's Stage / Flamenco Tavern <br/>
 <img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/vega_stage.png" alt="Vega Stage Image" /> <br/>
