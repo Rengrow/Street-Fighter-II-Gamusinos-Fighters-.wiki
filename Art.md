@@ -1,6 +1,9 @@
 ## Page Index
 - [Mood analysis](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#mood-analysis)
 - [Sprites](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#sprites)
+	- [Characters Spritesheets](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#characters-spritesheets)
+	- [SFX Spritesheets](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#sfx-spritesheets)
+	- [Stages Spritesheets](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#stages-spritesheets)
 - [Level Art](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art#level-art)
 <br /><br />
 ## Mood analysis
