@@ -1,5 +1,5 @@
 ## Game title
-<p>"Street Fighter II: The World Warrior". As a sequel to "Street Fighter" from 1987, it followed the one on one fighting with 2D sprites formula, adding an upgrade on mechanics (implementing combos, special moves, fighting against another player...), better designs for the characters and backgrounds, bonus stages... Overall, it defined the basis of what a fighting game is.</p>
+<p>"Street Fighter II: The World Warrior". As a sequel to "Street Fighter" from 1987, it followed the one on one fighting with 2D sprites formula, adding an upgrade on mechanics (implementing combos, special moves, fighting against another player...), better designs for the characters and backgrounds, bonus stages... Overall, it defined the basis of what a fighting game is while improving the franchise.</p>
 
 <p> Note: References are done in the wiki by placing a numer which directs the reader to that link in the bibliography. Clicking on the number sends the reader directly to said link.
 
