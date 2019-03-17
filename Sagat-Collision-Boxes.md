@@ -1042,10 +1042,6 @@ LP version:
 <td colspan="2" align="center"> 28 </td>
 <td colspan="4" align="center"> 35
 </td></tr></tbody></table>
-<p>One of the main anti airs in the game,however U.S. first revision it 
-only knocksdown the Jab Tiger Uppercut,in later ones every version 
-knocksdown
-</p>
 <p>Tiger Knee:</b> ↓↘→↗ + Kick
 </li>
 </ul>
