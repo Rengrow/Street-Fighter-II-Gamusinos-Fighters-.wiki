@@ -22,41 +22,41 @@ Street Fighter II: The World Warrior had considerably detailed graphics for what
 ## Level Art
 [[29|https://www.spriters-resource.com/arcade/streetfighter2/]], [[30|https://mega.nz/#!IUE2UBxT!UDFi0rQKKbVreJ7_Ppm-lBNctQSkhC-gVrRBVyvqjnc]]
 
-Ryu's Stage / Suzaku Castle
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ryu_stage.png" alt="Ryu Stage Image" />
+Ryu's Stage / Suzaku Castle <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ryu_stage.png" alt="Ryu Stage Image" /> <br/>
+ 
+Ken's Stage / Battle Harbor <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ken_stage.png" alt="Ken Stage Image" /> <br/>
 
-Ken's Stage / Battle Harbor
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ken_stage.png" alt="Ken Stage Image" />
+Chun Li's Stage / Shopping District, Taiping Road <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/chunLi_stage.png" alt="Chun Li Stage Image" /> <br/>
 
-Chun Li's Stage / Shopping District, Taiping Road
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/chunLi_stage.png" alt="Chun Li Stage Image" />
+Blanka's Stage / Amazon River Basin <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/blanka_stage.png" alt="Blanka Stage Image" /> <br/>
 
-Blanka's Stage / Amazon River Basin
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/blanka_stage.png" alt="Blanka Stage Image" />
+Zangief's Stage / Big Factory <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/zangief_stage.png" alt="Zangief Stage Image" /> <br/>
 
-Zangief's Stage / Big Factory
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/zangief_stage.png" alt="Zangief Stage Image" />
+E. Honda's Stage / Kapukon Yu <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/honda_stage.png" alt="E. Honda Stage Image" /> <br/>
 
-E. Honda's Stage / Kapukon Yu
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/honda_stage.png" alt="E. Honda Stage Image" />
+Guile's Stage / Air Force Base <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/guile_stage.png" alt="Guile Stage Image" /> <br/>
 
-Guile's Stage / Air Force Base
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/guile_stage.png" alt="Guile Stage Image" />
+Dhalsim's Stage / Maharaja's Palace <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/dhalsim_stage.png" alt="Dhalsim Stage Image" /> <br/>
 
-Dhalsim's Stage / Maharaja's Palace
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/dhalsim_stage.png" alt="Dhalsim Stage Image" />
+Vega's Stage / Flamenco Tavern <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/vega_stage.png" alt="Vega Stage Image" /> <br/>
 
-Vega's Stage / Flamenco Tavern
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/vega_stage.png" alt="Vega Stage Image" />
+Balrog's Stage / Las Vegas <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/balrog_stage.png" alt="Balrog Stage Image" /> <br/>
 
-Balrog's Stage / Las Vegas
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/balrog_stage.png" alt="Balrog Stage Image" />
-
-M. Bison's Stage / Temple Hideout
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/mBison_stage.png" alt="M. Bison Stage Image" />
-
-Sagat's Stage / Ayutthaya Ruins
-<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/sagat_stage.png" alt="Sagat Stage Image" />
+M. Bison's Stage / Temple Hideout <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/mBison_stage.png" alt="M. Bison Stage Image" /> <br/>
+ 
+Sagat's Stage / Ayutthaya Ruins <br/>
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/sagat_stage.png" alt="Sagat Stage Image" /> <br/>
 
 <br> <br> 
 ***
