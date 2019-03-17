@@ -12,6 +12,9 @@ Street Fighter II: The World Warrior had considerably detailed graphics for what
 
 ## Level Art
 [[29|https://www.spriters-resource.com/arcade/streetfighter2/]], [[30|https://mega.nz/#!IUE2UBxT!UDFi0rQKKbVreJ7_Ppm-lBNctQSkhC-gVrRBVyvqjnc]]
+
+<img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ryu_stage.png" alt="Ryu Stage Image" />
+
 <br> <br> 
 ***
 > * Return to [Page Index](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Art/#page-index).<br> 
