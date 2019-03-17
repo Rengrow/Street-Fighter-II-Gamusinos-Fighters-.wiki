@@ -1,7 +1,18 @@
 ## Page Index
 - [Narrative Structure](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#narrative-structure)
 - [Analysis of each Level](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#analysis-of-each-level)
-	- [Colision Boxes](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#collision-boxes)
+	- [Frame Tables and Collision Boxes](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#frame-tables-and-collision-boxes)
+		- [Ryu Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Ryu-Collision-Boxes)
+		- [Ken Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Ken-Collision-Boxes)
+		- [Blanka Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Blanka-Collision-Boxes)
+		- [Chun Li Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Chun-Li-Collision-Boxes)
+		- [Dhalsim Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Dhalsim-Collision-Boxes)
+		- [Guile Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Guile-Collision-Boxes)
+		- [Zangief Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Zangief-Collision-Boxes)
+		- [Balrog Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Balrog-Collision-Boxes)
+		- [M. Bison Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/M.-Bison-Collision-Boxes)
+		- [Sagat Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Sagat-Collision-Boxes)
+		- [Vega Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Vega-Collision-Boxes)
 - [Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#gameplay)
 	- [Controls](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#controls)
 		- [User interaction](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design#user-interaction)
@@ -47,6 +58,8 @@ Different versions (lp,mp,hp,lk,mk,hk): if a special move can be performed using
 **Dizzy damage**: The amount stated in the frame table +/-3 (depending on RNG). A character gets dizzy once they reach 32 stun points.<br/>
 The exact way RNG messes up with the calculations can be found on the tables at [[21|http://wiki.shoryuken.com/Random_Damage_(HF)]]. <br/>
 
+- [Ryu Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Ryu-Collision-Boxes)
+- [Ken Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Ken-Collision-Boxes)
 
 
 ## Gameplay
