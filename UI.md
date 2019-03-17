@@ -45,6 +45,34 @@ With that said, let's show it point by point [[21|http://wiki.shoryuken.com/Stre
 
 ## Spritesheet of all the UI elements
 
+### Title Screen
+
+![Title Screen UI Image](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/title_screen.png)
+
+### Characters Selection
+
+![Characters Selection UI Image](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/character_selection.png)
+
+### Portraits
+
+![Portraits 1](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/portraits_1.png)
+![Portraits 2](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/portraits_2.png)
+![Portraits 3](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/portraits_3.png)
+![Portraits 4](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/portraits_4.png)
+
+### Victory Quotes
+
+![Victory Quotes Guiles, Ken and Chun Li](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/victory_quotes_guiles_ken_chunLi.png)
+![Victory Quotes Ryu, Honda and Blanka](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/victory_quotes_ryu_honda_blanka.png)
+![Victory Quotes Vega, Sagat and Bison](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/victory_quotes_vega_sagat_bison.png)
+![Victory Quotes Zangief, Dhalsim and Balrog](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/victory_quotes_zangief_dhalsim_balrog.png)
+
+### Fight HUD
+![Fight HUD](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/fight_hud.png)
+
+### VS Mode and Game Over screen elements
+![VS mode and game over screen elements](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/vs_mode-game_over.png)
+
 <br> <br> 
 ***
 > * Return to [Page Index](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI/#page-index).<br> 
