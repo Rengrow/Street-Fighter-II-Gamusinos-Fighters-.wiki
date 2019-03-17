@@ -79,7 +79,7 @@
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/new_challenger.ogg">15.	Here Comes A New Challenger</a></td>
 		<td>This song plays when a new challenger appear</td>
-		<td><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/new_challenger.png" alt="New Challenger Image" /></td>
+		<td><img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/here_comes_a_new_challenger.png" alt="New Challenger Image" /></td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/music/japan_h_1.ogg">16.	Japan (E. Honda) I</a></td>
