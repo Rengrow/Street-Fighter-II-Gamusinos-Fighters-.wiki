@@ -60,7 +60,15 @@ The exact way RNG messes up with the calculations can be found on the tables at 
 
 - [Ryu Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Ryu-Collision-Boxes)
 - [Ken Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Ken-Collision-Boxes)
-
+- [Blanka Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Blanka-Collision-Boxes)
+- [Chun Li Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Chun-Li-Collision-Boxes)
+- [Dhalsim Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Dhalsim-Collision-Boxes)
+- [Guile Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Guile-Collision-Boxes)
+- [Zangief Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Zangief-Collision-Boxes)
+- [Balrog Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Balrog-Collision-Boxes)
+- [M. Bison Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/M.-Bison-Collision-Boxes)
+- [Sagat Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Sagat-Collision-Boxes)
+- [Vega Collision Boxes](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Vega-Collision-Boxes)
 
 ## Gameplay
 
