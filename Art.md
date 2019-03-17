@@ -24,15 +24,19 @@ Street Fighter II: The World Warrior had considerably detailed graphics for what
 
 Ryu's Stage / Suzaku Castle <br/>
 <img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ryu_stage.png" alt="Ryu Stage Image" /> <br/>
+Here, the fight takes place on the rooftops of the Suzaku Castle. It has breakable (upon attack contact) signs on both sides of the stage reading Fūrinkazan (風林火山? "Wind Forest Fire Mountain"), a shortened version of a quote from Sun Tzu's Art of War. The same message is seen written on Ryu's belt in some of his appearances.<br/>
  
 Ken's Stage / Battle Harbor <br/>
 <img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/ken_stage.png" alt="Ken Stage Image" /> <br/>
+Here, the fight takes palce in a small port near a village. No interactable items are found in this stage. However, there is a minor easter egg to be found: the ship on the right has it's name embroded in gold visible to the player: "Capcom", which is, of course, the name of the company responsable of Street Fighter.<br/>
 
 Chun Li's Stage / Shopping District, Taiping Road <br/>
 <img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/chunLi_stage.png" alt="Chun Li Stage Image" /> <br/>
+Here, the fight takes palce in a crowded chinease shopping district. There, the player can spot numerous sellers of real companies, such as Coca-cola or Xiamen Meat Company. No interactable items in this stage, however, multiple times per fight some people riding a motorcycle traverse the street , both looking up to the fight. Despite being named Taiping Road, the stage appears to be based on Chun Yeung Street, which contains a real Xiamen Meat Company post. <br/>
 
 Blanka's Stage / Amazon River Basin <br/>
 <img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/blanka_stage.png" alt="Blanka Stage Image" /> <br/>
+A small village by the Amazon River is the set up of this stage. No interactable items, the only moving part of the stage are the spectators, which will cheer the fighters constantly.
 
 Zangief's Stage / Big Factory <br/>
 <img src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/zangief_stage.png" alt="Zangief Stage Image" /> <br/>
