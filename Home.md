@@ -35,6 +35,11 @@
 <br/>
 
 ***
+Most of the sprites presented in this wiki have been gathered cooperatively with other team making the same project as us. You can check their wiki down below:
+- https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki
+***
+
+***
 > We don't own any of the information or images of this wiki. Street Fighter II and all of the content used for the wiki is property of Capcom. Every piece of content is used and can be used by anyone for non-commercial projects.
 Most of the sprites presented in this wiki have been gathered cooperatively with other team making the same project as us. You can check their wiki down below:
 - https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki
