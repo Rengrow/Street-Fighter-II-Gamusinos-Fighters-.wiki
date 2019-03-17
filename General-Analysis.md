@@ -21,7 +21,7 @@
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/artoffightingwiki.jpg]]
 </p>
 <p>
-Same principle of SF2, made his own twist adding a rechargable energy bar limiting super moves uses and a camera that zoomed in / put following the characters.
+Same principle of SF2, made his own twist adding a rechargable energy bar limiting super moves uses and a camera that zoomed in or stayed put, following the characters.
 </p>
 <p>
 <en>Asura Blade</en>
