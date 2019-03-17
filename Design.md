@@ -188,7 +188,7 @@ So, as shown with this few examples, the nuances of each type of arcade stick ca
 
 ### General gameplay
 
-Street Fighter II: the World Warrior has quite a simple game overall structure, as almost every fighting game does (specially classic 2D fighting games) [[11|https://streetfighter.fandom.com/wiki/Street_Fighter_series]], [[21|http://wiki.shoryuken.com/Street_Fighter_2:_The_World_Warrior]]. In a 1v1 match in Street Fighter II, there are only 3 game elements interacting: the 2 characters controlled by the players and the scenario's boundaries. Even if playing solo on the arcade version, the game behaves the exact same way, only one of the characters is controlled via IA [[12|https://sf2platinum.wordpress.com/2017/01/20/the-ai-engine/]].
+Street Fighter II: the World Warrior has quite a simple game overall structure, as almost every fighting game does (specially classic 2D fighting games) [[11|https://streetfighter.fandom.com/wiki/Street_Fighter_series]], [[21|http://wiki.shoryuken.com/Street_Fighter_2:_The_World_Warrior]]. In a 1v1 match in Street Fighter II, there are only 3 game elements interacting: the 2 characters controlled by the players and the scenario's boundaries. Even when playing solo on the arcade version, the game behaves the exact same way, only one of the characters is controlled via IA [[12|https://sf2platinum.wordpress.com/2017/01/20/the-ai-engine/]].
 
 ### The principles of Street Fighter II
 With all the information we have now, we're ready to begin to talk about how the player is supposed to play. In other words, how can the player reach Intentionality.
