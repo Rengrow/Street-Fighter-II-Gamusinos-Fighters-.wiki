@@ -9,7 +9,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -48,7 +48,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -94,7 +94,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -141,7 +141,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -189,7 +189,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -237,7 +237,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -285,7 +285,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -331,7 +331,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -377,7 +377,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -422,7 +422,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -462,7 +462,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -502,7 +502,7 @@
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -549,7 +549,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -587,7 +587,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -625,7 +625,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -663,7 +663,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -700,7 +700,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -731,7 +731,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -769,7 +769,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -807,7 +807,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -845,7 +845,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -883,7 +883,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Rnd Dmg Table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -990,7 +990,7 @@ Extremely unsafe unless connecting very late in the active frames.
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x040" title="Damage Scaling (HF)" class="mw-redirect">0x040</a>
+<td align="center">0x040
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -1115,7 +1115,7 @@ Bison's only special move with invincibility, though only 2 frames.
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -1194,7 +1194,7 @@ your timing.
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -1223,7 +1223,7 @@ your timing.
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x020" title="Damage Scaling (HF)" class="mw-redirect">0x020</a>
+<td align="center">0x020
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -1282,7 +1282,7 @@ rarely, and not against anyone who has an instantaneous anti-air.
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x060" title="Damage Scaling (HF)" class="mw-redirect">0x060</a>
+<td align="center">0x060
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -1310,7 +1310,7 @@ rarely, and not against anyone who has an instantaneous anti-air.
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x060" title="Damage Scaling (HF)" class="mw-redirect">0x060</a>
+<td align="center">0x060
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -1340,7 +1340,7 @@ rarely, and not against anyone who has an instantaneous anti-air.
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x060" title="Damage Scaling (HF)" class="mw-redirect">0x060</a>
+<td align="center">0x060
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
