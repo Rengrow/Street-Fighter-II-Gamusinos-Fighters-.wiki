@@ -57,7 +57,7 @@ First seen in X-men vs Street Fighter in '96, it's a street fighter game with 2 
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/MortalKombatwiki.jpg]]
 </p>
 <p>
-5 buttons, gameplay extremely similar to Street Fighter (with some extremely minor twists). Oddly enough, it's most famous innovation 8and selling point) is a mechanic that only comes into play once the match is over: the fatality. A cinematic-ish way to finnish your opponent once it's defeated.
+5 buttons, gameplay extremely similar to Street Fighter (with some extremely minor twists). Oddly enough, it's most famous innovation and selling point) is a mechanic that only comes into play once the match is over: the fatality, a flashy way to finnish your opponent once it's defeated.
 </p>
 <p>
 <en>Tekken1 </en>
@@ -75,7 +75,7 @@ Probably the most disctinct of the bunch. Seeing the first light of day in '95, 
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/crimsonalivewiki.jpg]]
 </p>
 <p>
-late installment of the formula, appearing first in 2003. 6 button layout, focused in resource (energy) managment in order to both perform and avoid special moves.
+Late installment of the formula, appearing first in 2003. 6 button layout, focused in resource (energy) managment in order to both perform and avoid special moves.
 </p>
 <p>
 <en>Fatal Fury </en>
@@ -91,7 +91,7 @@ Street fighter replica with one major disctinction: the fight takes place on two
 </p>
 
 ## Market positioning
-<p>When it was launched, games ran on arcade machines, so anyone who had money on their pocket could have a try, being found on arcade centers and other establishments. Due to the lack of limitation on the accessability department, the marketing was oriented to those who were already consumers, so the publicity, which was mainly done by specialized magazine and word of mouth, was targeted from young to adult males. [[1|https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior]], [[2|https://www.hobbyconsolas.com/reportajes/street-fighter-ii-analisis-retro-136806]]</p>
+<p>When it was launched, games ran on arcade machines, so anyone who had money on their pocket could have a try, being found on arcade centers and other establishments. Due to the lack of limitation on the accessability department, the marketing was oriented to those who were already consumers, so the publicity, which was mainly done by specialized magazines and word of mouth, was targeted from young to adult males. [[1|https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior]], [[2|https://www.hobbyconsolas.com/reportajes/street-fighter-ii-analisis-retro-136806]]</p>
 
 ## Technical profile
 <p>Hardware: the system board (the structure that puts all the elements together in a functional way) was produced by Capcom itself, known as the CP1 system, which had as controls an eight-directions joystick, as well as six buttons to command other actions (in this case, the attacks that the player wanted to launch) [[4|https://en.wikipedia.org/wiki/CP_System#Technical_specifications]], [[5|https://en.wikipedia.org/wiki/Arcade_system_board#Capcom]]. The main feature that beneffited this particular game is that each character can occupy different amounts of space on the memory, so if one of them needs to make more use of it, the other doesn't, and so, the game runs smoother due to the lack of innecessary memory occupation. More specifically, the main CPU was a microprocessor called Motorola 68000 [[6|https://es.wikipedia.org/wiki/Motorola_68000]], which ran at 10 MHz, supported by the Zilog Z80, which only run at 3.579 MHz. The game was stored in a ROM, that is, a memory device that only allows to be read, not overwritten, which showed the image in a video bitmap format, allowing for a 384x224 resolution, a refresh time of 60 Hz, 4096 colors on screen and a total pallet of 65536 colors, also containing 8 playable characters and 4 NPC bosses. Audio otherwise, it used the YM2151 [[7|https://es.wikipedia.org/wiki/Yamaha_YM2151]] chip combined with the MSM6295, since it was usual at that time to combine various chips to get over technical limitations.</p>
