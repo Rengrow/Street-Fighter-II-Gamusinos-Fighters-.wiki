@@ -9,7 +9,7 @@
 
 ## Genre
 <p>
-1 vs 1, 2D fighting game [[1|https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior]] 
+Street Fighter II: The World Warrior is a 1 vs 1, 2D fighting game, and one of the most successful and relevant of its genre. [[1|https://ca.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior]] 
 </p>
 
 ## Similar series
