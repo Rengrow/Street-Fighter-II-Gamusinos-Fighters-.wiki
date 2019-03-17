@@ -48,7 +48,7 @@ Frame Advantage: how many frames of difference there are between the moment you 
 Frame Count: how many frames is a sprite shown in screen<br/>
 Simplified: how many frames in each of the 3 parts of the move: charge, hit, recovery<br/>
 Range (from axis)(just on throws): range on a throw, starting to count from middle of character<br/>
-Range advantage(just on throws):range on a throw, starting to count from furthest pixel of the character's hitbox
+Range advantage(just on throws):range on a throw, starting to count from furthest pixel of the character's hitbox<br/>
 Different versions (lp,mp,hp,lk,mk,hk): if a special move can be performed using different buttons, the different properties of each version<br/>
 
 **Note**: Damage / Stun does not reflect the exact damage or stun inflicted, these are just variables appearing on a formula used to determine those factors. Such formulae are: <br/>
