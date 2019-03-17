@@ -1488,3 +1488,12 @@ Rounhouse: 3 Times <br>
 <td align="center"> <a href="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ryu/Sf2ww-ryu-dizzy3.png" class="image"><img alt="Sf2ww-ryu-dizzy3.png" src="/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/collision_box/Ryu/Sf2ww-ryu-dizzy3.png" width="87" height="114"></a>
 </td></tr>
 </tbody></table>
+
+
+<br> <br> 
+***
+> * Return to [Page Index](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/Design/#page-index).<br> 
+> * Go to the [Next Page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki/UI).<br> 
+> * Return to [Main Page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki). 
+***
+> We don't own any of the information or images of this wiki. Street Fighter II and all of the content used for the wiki is property of Capcom. Every piece of content is used and can be used by anyone for non-commercial projects.
