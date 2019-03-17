@@ -145,7 +145,7 @@ Side note: The fact that the American buttons make sound once pressed is known t
 While special moves will be addressed from a gameplay perspective it's important to understand why their use and attributes are directly in relation with how they are executed. To show such relations, we will address a few moves previously mentioned in this section, plus a few more, and explain the relation between the type of stick at use and the hand motion needed to execute them. Beware, the examples shown below are just a  representation, as similar instances happen multiple times in each character. [[21|http://wiki.shoryuken.com/Street_Fighter_2:_The_World_Warrior]]
 
 <ul>
-Chun Li's Spinning Bird Kick
+<li>Chun Li's Spinning Bird Kick</li>
 
 <li>Input motion: Down, Up, Kick</li>
 
