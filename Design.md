@@ -26,24 +26,24 @@ However, its interesting the fact that the AI is oversimplified, consisting of b
 The first seven levels consist on battle against the playable characters, excluding the one the player is using. The order in which those happen is completely irrelevant, since at the end of the day, they must all be fought. When defeating all playable characters consecutively, the game throws at the player the four NPC bosses in consecutive, separate battles, as the other ones were. Interestingly enough, the AI has scripted how to react to each type of move independently to the enemy they are fighting against, and every enemy you fight against has the same AI, so the difficulty (apart from the approach the player takes to each fighter, depending on the kind of fighter they chose) doesn't change from the first to the last opponent [[11|https://streetfighter.fandom.com/wiki/Street_Fighter_series]], [[12|https://sf2platinum.wordpress.com/2017/01/20/the-ai-engine/]].
 
 ### Frame Tables 
-How to read these Frame Tables? Here it is what each section means:
-Damage: Base damage this move does
-Stun: Base stun damage this move does
-Stun Timer: Hit stun that inflicts on opponent upon sucessful connection
-Chain Cancel: Is it part of a chain combo?
-Special Cancel: Is a move which recovery can be avoided by performing special cancel?
-Frame Advantage: how many frames of difference there are between the moment you recover control of your character vs your opponent does
-Frame Count: how many frames is a sprite shown in screen
-Simplified: how many frames in each of the 3 parts of the move: charge, hit, recovery
-Range (from axis)(just on throws): range on a throw, starting to count from middle of character
+How to read these Frame Tables? Here it is what each section means:<br/>
+Damage: Base damage this move does<br/>
+Stun: Base stun damage this move does<br/>
+Stun Timer: Hit stun that inflicts on opponent upon sucessful connection<br/>
+Chain Cancel: Is it part of a chain combo?<br/>
+Special Cancel: Is a move which recovery can be avoided by performing special cancel?<br/>
+Frame Advantage: how many frames of difference there are between the moment you recover control of your character vs your opponent does<br/>
+Frame Count: how many frames is a sprite shown in screen<br/>
+Simplified: how many frames in each of the 3 parts of the move: charge, hit, recovery<br/>
+Range (from axis)(just on throws): range on a throw, starting to count from middle of character<br/>
 Range advantage(just on throws):range on a throw, starting to count from furthest pixel of the character's hitbox
-Different versions (lp,mp,hp,lk,mk,hk): if a special move can be performed using different buttons, the different properties of each version
+Different versions (lp,mp,hp,lk,mk,hk): if a special move can be performed using different buttons, the different properties of each version<br/>
 
-**Note**: Damage / Stun does not reflect the exact damage or stun inflicted, these are just variables appearing on a formula used to determine those factors. Such formulae are: 
-**Non-throw damage** - (base + rnd) * char_scaling * life-scaling. Base: the number displayed on the frame tables. Rnd: A random modifier. Char_scaling: each character has a damage mitigation modifier, taking X out of each Y amount: 27/32 for 	Ryu, Guile, Ken, Chun Li and Dhalsim; 25/32 for	E.Honda and Blanka; 22/32 for Zangief, topping the list. Life-scaling: how much life the opponent has is a factor in the damage calculation: less hp adds damage reduction.
-**Throw damage**: the same as non-throw, without character damage reduction. However, if the player is behind on rounds, damage is increased.
-**Dizzy damage**: The amount stated in the frame table +/-3 (depending on RNG). A character gets dizzy once they reach 32 stun points.
-The exact way RNG messes up with the calculations can be found on the tables at [[21|http://wiki.shoryuken.com/Random_Damage_(HF)]]. 
+**Note**: Damage / Stun does not reflect the exact damage or stun inflicted, these are just variables appearing on a formula used to determine those factors. Such formulae are: <br/>
+**Non-throw damage** - (base + rnd) * char_scaling * life-scaling. Base: the number displayed on the frame tables. Rnd: A random modifier. Char_scaling: each character has a damage mitigation modifier, taking X out of each Y amount: 27/32 for 	Ryu, Guile, Ken, Chun Li and Dhalsim; 25/32 for	E.Honda and Blanka; 22/32 for Zangief, topping the list. Life-scaling: how much life the opponent has is a factor in the damage calculation: less hp adds damage reduction.<br/>
+**Throw damage**: the same as non-throw, without character damage reduction. However, if the player is behind on rounds, damage is increased.<br/>
+**Dizzy damage**: The amount stated in the frame table +/-3 (depending on RNG). A character gets dizzy once they reach 32 stun points.<br/>
+The exact way RNG messes up with the calculations can be found on the tables at [[21|http://wiki.shoryuken.com/Random_Damage_(HF)]]. <br/>
 
 ### Collision boxes:
 [[21|http://wiki.shoryuken.com/Street_Fighter_2:_The_World_Warrior]]
