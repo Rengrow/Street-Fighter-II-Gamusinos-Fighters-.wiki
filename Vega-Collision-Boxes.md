@@ -43,9 +43,7 @@
 <td align="center"> 4 </td>
 <td colspan="2" align="center"> 5
 </td></tr></tbody></table>
-<p>Standing Jab and Standing Short are identical in frame data and hitboxes.
-</p><p><br>
-</p>
+<br />
 <p>Standing Strong/Forward:</p>
 <table><tbody><tr>
 <td align="center"> Damage+vega </td>
@@ -731,8 +729,7 @@ the vega.
 <td align="center"> Simplified </td>
 <td colspan="2" align="center"> 10
 </td></tr></tbody></table>
-<p>In the American Version Vega only roll 1 time,in the Japanese one...
-</p><p><b>Active part 1:</b>
+<p><b>Active part 1:</b>
 </p>
 <p>Jab Version:</b> This does not occur.
 </li>
