@@ -35,7 +35,7 @@
 <br/>
 
 ***
-Most of the sprites presented in this wiki have been gathered cooperatively with other team making the same project as us. You can check their wiki down below:
+> Most of the sprites presented in this wiki have been gathered cooperatively with other team making the same project as us. You can check their wiki down below:
 - https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki
 ***
 
