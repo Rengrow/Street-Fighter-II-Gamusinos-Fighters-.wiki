@@ -1533,6 +1533,633 @@ Jab	0	3	1	3	1	3	1	3	1	1	2
 Strong	0	3	1	3	1	3	1	3	1	1	2
 Fierce	1	3	1	3	1	3	1	3	1	1	2
 <br/><br/>
+
+####Zangief
+tanding Normals
+Standing LP:
+Damage	12	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+6
+Frame Count	2	4	5
+Simplified	2	4	5
+Standing MP:
+Damage	18	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+12
+Frame Count	2	2	3	5
+Simplified	1+4	3	5
+Standing HP:
+Damage	 ?	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-11
+Frame Count	3	3	6	10	8	6	5
+Simplified	1+6	4	29
+Standing LK:
+Damage	12	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+10
+Frame Count	2	2	5
+Simplified	1+4	5
+Standing MK:
+Damage	18	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+7
+Frame Count	3	3	4	4	5
+Simplified	1+6	4	9
+Standing HK:
+Damage	22	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+5
+Frame Count	4	8	11
+Close Standing Normals
+Close Standing LP:
+Damage	 ?	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+3
+Frame Count	2	2	2	2	4	4	5
+Simplified	1+2	4	15
+Close Standing LK:
+Damage	12	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+2
+Frame Count	3	2	2	8	4	1
+Simplified	1+7	8	5
+Close Standing MK:
+Damage	18	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+2
+Frame Count	3	3	4	4	5
+Simplified	1+6	4	9
+Close Standing HK:
+Damage	22+6	
+Stun	10~16+1~7
+Stun Timer	80+70
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-17
+Frame Count	2	2	2	3	6	8	8	10	8	5
+Simplified	1+9	14	31
+Crouching Normals
+Crouching LP:
+Damage	6	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	Yes
+Special Cancel	Yes
+Frame Advantage	-4
+Frame Count	3	5
+
+Crouching MP:
+Damage	18	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+12
+Frame Count	3	3	8	4	5
+Simplified	1+6	8	9
+Crouching HP:
+Damage	22	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-11
+Frame Count	3	3	8	10	13
+Simplified	1+6	8	23
+Crouching LK:
+Damage	12	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+3
+Frame Count	3	4	7
+Crouching MK:
+Damage	18	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+5
+Frame Count	3	6	9
+Crouching HK:
+Damage	22	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+1
+Frame Count	4	8	13
+Aerial Normals
+Neutral/Diagonal Jumping LP:
+Damage	14	
+Stun	1~7
+Stun Timer	40
+Frame Count	2	3	8	∞
+Simplified	2	11	∞
+Diagonal Jumping LP:
+Damage	16	
+Stun	1~7
+Stun Timer	40
+Frame Count	2	3	8	∞
+Simplified	2	11	∞
+Neutral Jumping MP:
+Damage	20	
+Stun	5~11
+Stun Timer	50
+Frame Count	2	3	8	∞
+Simplified	2	11	∞
+Diagonal Jumping MP:
+Damage	20	
+Stun	5~11
+Stun Timer	50
+Frame Count	2	3	8	∞
+Simplified	2	11	∞
+Neutral Jumping HP:
+Damage	24	
+Stun	11~17
+Stun Timer	60
+Frame Count	2	3	8	∞
+Simplified	2	11	∞
+Diagonal Jumping HP:
+Damage	22	
+Stun	11~17
+Stun Timer	60
+Frame Count	1	3	3	7	3	3	∞
+Simplified	1+7	4	∞
+Neutral Jumping LK:
+Damage	14	
+Stun	1~7
+Stun Timer	40
+Frame Count	3	∞
+Diagonal Jumping LK:
+Damage	16	
+Stun	1~7
+Stun Timer	40
+Frame Count	3	∞
+Simplified	3	∞
+Neutral Jumping MK:
+Damage	20	
+Stun	5~11
+Stun Timer	50
+Frame Count	3	16	8	6	4	∞
+Simplified	3	16	∞
+Diagonal Jumping MK:
+Damage	20	
+Stun	5~11
+Stun Timer	50
+Frame Count	3	16	8	6	4	∞
+Simplified	3	16	∞
+Neutral Jumping HK:
+Damage	24	
+Stun	11~17
+Stun Timer	60
+Frame Count	3	8	8	6	4	∞
+Simplified	3	8	∞
+Diagonal Jumping HK:
+Damage	22	
+Stun	11~17
+Stun Timer	60
+Frame Count	3	8	8	6	4	∞
+Simplified	3	8	∞
+Unique Moves
+Headbutt: (Jump straight up, ↖/↑/↗ + Strong/Fierce)
+Strong
+
+Damage	14	
+Stun	5~11
+Stun Timer	50
+Frame Count	3	8	∞
+Fierce
+
+Damage	14	
+Stun	11~17
+Stun Timer	60
+Frame Count	3	6	∞
+Flying Body Attack a.k.a. Chest Splash: (Jump diagonally, ↙/↓/↘ + Fierce)
+
+Damage	14	
+Stun	5~11
+Stun Timer	60
+Frame Count	5	∞
+Throws
+Standing Normal Grabs Throwboxes:
+
+Throw	Hold	
+Damage	32	Damage	16+(4*n)
+Duration	-	Duration	300
+Stun	7~13	Stun	-
+Stun Timer	100	Stun Timer	-
+Range (from axis)	69	Range (from axis)	69
+Range advantage	24	Range advantage	24
+Pile Driver (←/→ + Strong): 32
+
+Iron Claw (←/→ + Fierce): 16,4*n
+
+Brain Buster (←/→ + Forward): 32
+
+Kamitsuki a.k.a. Bite (←/→ + Roundhouse): 16,4*n
+
+Crouch Grabs Throwboxes:
+
+Throw	Hold	
+Damage	28	Damage	16+(4*n)
+Duration	-	Duration	300
+Stun	5~11	Stun	5~11
+Stun Timer	100	Stun Timer	-
+Range (from axis)	69	Range (from axis)	69
+Range advantage	24	Range advantage	24
+Stomach Claw (↙/↓/↘ + Strong/Fierce): 16,4*n
+
+Deadly Driver (↙/↓/↘ + Strong): 28
+
+Leg Throw (↙/↓/↘ + Fierce): 28
+
+Special Moves
+Double Lariat: Press all Punch Buttons
+Damage	22	
+Stun	13~19
+Stun Timer	120
+Frame Advantage	-25
+Frame Count	11	5	5	5	5	5	5	5	5	5	5	3
+
+
+Spinning Piledriver: (360 + P)
+Damage	44	
+Duration	130
+Stun	5~11
+Stun Timer	60
+Range (from axis)	64
+Range advantage	35
+<br/><br/>
+
+#### Chun li
+Standing Normals
+Standing LP:
+Damage	4	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+7
+Frame Count	2	2	4	3	1
+Simplified	1+4	4	4
+Standing MP:
+Damage	12	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+11
+Frame Count	2	2	4	3	1
+Simplified	1+4	4	4
+Standing HP:
+Damage	16	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-1
+Frame Count	2	3	6	10	7	1
+Simplified	1+5	6	18
+Standing LK:
+Damage	8	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+5
+Frame Count	3	3	5	4	1
+Simplified	1+6	5	5
+Standing MK:
+Damage	12	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+7
+Frame Count	3	3	5	4	4
+Simplified	1+6	5	8
+Standing HK:
+Damage	16	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+3
+Frame Count	3	3	4	8	7	7
+Simplified	1+10	8	14
+Close Standing Normals
+Close Standing LP:
+Damage	8	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	Yes
+Special Cancel	Yes
+Frame Advantage	+7
+Frame Count	3	2	3	4	3
+Simplified	1+2	3	7
+Close Standing MP:
+Damage	12	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+13
+Frame Count	2	2	4	3	1
+Simplified	1+4	4	4
+Close Standing HP:
+Damage	16	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	-8
+Frame Count	3	20	11
+Close Standing LK:
+Damage	8	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+5
+Frame Count	3	3	5	4	1
+Simplified	1+6	4	5
+Close Standing MK:
+Damage	12	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+6
+Frame Count	3	3	3	6	3	4	1
+Simplified	1+6	9	8
+Close Standing HK:
+Damage	16	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-2
+Frame Count	3	3	6	8	11
+Simplified	1+6	6	19
+Crouching Normals
+Crouching LP:
+Damage	6	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+6
+Frame Count	2	2	4	4	1
+Simplified	1+4	4	5
+Crouching MP:
+Damage	10	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+11
+Frame Count	2	2	4	4	1
+Simplified	1+4	4	5
+Crouching HP:
+Damage	16	
+Stun	11~17
+Stun Timer	80
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-2/-1
+Frame Count	3	3	6	8	11
+Simplified	1+6	6	19
+Crouching LK:
+Damage	8	
+Stun	1~7
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	+7
+Frame Count	3	3	4	4	1
+Simplified	6	4	5
+Crouching MK:
+Damage	10	
+Stun	5~11
+Stun Timer	60
+Chain Cancel	No
+Special Cancel	Yes
+Frame Advantage	+12
+Frame Count	1+4	5	4
+Crouching HK:
+Damage	14	
+Stun	5~11
+Stun Timer	130
+Chain Cancel	No
+Special Cancel	No
+Frame Advantage	-2
+Frame Count	3	3	6	8	11
+Simplified	1+6	6	19
+Aerial Normals
+Neutral Jumping LP:
+Damage	10	
+Stun	1~7
+Stun Timer	40
+Frame Count	3	3	2	∞
+Simplified	8	∞
+Diagonal Jumping LP:
+Damage	10	
+Stun	1~7
+Stun Timer	40
+Frame Count	3	3	∞
+Simplified	6	∞
+Neutral Jumping MP:
+Damage	14	
+Stun	5~11
+Stun Timer	50
+Frame Count	3	3	2	16	2	3	4	∞
+Simplified	8	16	∞
+Diagonal Jumping MP:
+Damage	14	
+Stun	5~11
+Stun Timer	50
+Frame Count	3	3	8	3	4	∞
+Simplified	6	8	∞
+Neutral Jumping HP:
+Damage	16	
+Stun	11~17
+Stun Timer	60
+Frame Count	3	3	2	8	2	3	4	∞
+Simplified	8	8	∞
+Diagonal Jumping HP:
+Damage	16	
+Stun	11~17
+Stun Timer	60
+Frame Count	3	3	8	3	4	∞
+Simplified	6	8	∞
+
+Neutral Jumping LK:
+Damage	10	
+Stun	1~7
+Stun Timer	40
+Frame Count	3	3	∞
+5	6	∞
+Diagonal Jumping LK:
+Damage	10	
+Stun	1~7
+Stun Timer	40
+Frame Count	3	3	∞
+5	6	∞
+Neutral Jumping MK:
+Damage	12	
+Stun	5~11
+Stun Timer	50
+Frame Count	3	3	16	3	∞
+Simplified	6	16	∞
+Diagonal Jumping MK:
+Damage	12	
+Stun	5~11
+Stun Timer	50
+Frame Count	3	3	16	3	∞
+Simplified	6	16	∞
+Neutral Jumping HK:
+Damage	16	
+Stun	11~17
+Stun Timer	60
+Frame Count	1	2	5	4	4	4	6	∞
+Simplified	3	13	∞
+Diagonal Jumping HK:
+Damage	16	
+Stun	11~17
+Stun Timer	60
+Frame Count	3	3	6	4	6	6	∞
+Simplified	6	6	4	6	∞
+Unique Moves
+Head Stomp: (On air, ↙/↓/↘ + Mk)
+Damage	 ?	
+Stun	5~11
+Stun Timer	40
+Chain Cancel	No
+Special Cancel	 ?
+Frame Advantage	 ?
+Frame Count	1	2	∞
+Simplified	3	∞
+Throws
+Koshuu Tou: (←/→ + MP or HP)
+Damage	20+(4*n)	
+Duration	130
+Stun	5~11
+Stun Timer	100
+Range (from axis)	48
+Range advantage	23
+Ryuusei Raku: (On Air ←/→ + MP or HP)
+Damage	20+(4*n)	
+Duration	130
+Stun	7~13
+Stun Timer	100
+Range (from axis)	58
+Range advantage	33
+Special Moves
+Hyakurretsu Kyaku: press any single Kick repeatedly
+Startup:
+Short	7	8
+Foward	7	8
+Roundhouse	7	8
+Cycle:
+
+Damage	22/24/26	
+Stun	13~19
+Stun Timer	120
+Frame Advantage	-7/-5/-6
+Short	4	4	4	4	4	4	4	4
+Foward	2	2	2	2	2	2	2	2
+Roundhouse	1	1	1	1	1	1	1	1
+Recovery:
+Short	2	2
+Foward	4	4
+Roundhouse	6	6
++9 on block if is blocked 3 times (point blank). +4 for 2 blocks.
+
+
+Spinning Bird Kick: charge ↓, ↑ + Kick (charge 60f)
+Startup:
+
+Damage	24	
+Stun	13~19
+Stun Timer	120
+Frame Advantage	-6/-9/-11
+Frame Count	1	4	3	2	3	4	6
+Active:
+
+LK version :
+
+
+4	3	2	1	1	1	1	1
+
+2	1	2	2	3	4	4	2
+MK version :
+
+
+4	4	3	3	2	2	1	1
+
+1	1	1	1	1	1	1	1
+
+2	1	1	2	2	3	3	4
+
+2
+HK version :
+
+
+5	4	4	3	3	2	2	2
+
+1	1	1	1	1	1	1	1
+
+1	1	1	1	1	1	1	1
+
+1	1	1	1	1	2	1	1
+
+2	2	3	3	3	3
+
+Recovery:
+
+Short:
+
+
+2	3	2	2	3	3	1
+Foward:
+
+
+2	3	2	2	3	3	1
+Roundhouse:
+
+
+2	3	2	2	3	3	1
+<br/><br/>
 ### Collision boxes:
 [[21|http://wiki.shoryuken.com/Street_Fighter_2:_The_World_Warrior]]
 
