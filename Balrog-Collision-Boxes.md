@@ -811,7 +811,7 @@
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x080" title="Damage Scaling (HF)" class="mw-redirect">0x080</a>
+<td align="center">0x080
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
@@ -863,7 +863,7 @@
 </td></tr>
 <tr>
 <td align="center"> Random dmg table </td>
-<td align="center"> <a href="http://wiki.shoryuken.com/Damage_Scaling_(HF)#0x080" title="Damage Scaling (HF)" class="mw-redirect">0x080</a>
+<td align="center">0x080
 </td></tr>
 <tr>
 <td align="center"> Stun </td>
