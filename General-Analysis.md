@@ -15,7 +15,7 @@
 ## Similar series
 
 <p>
-Art of fighting
+<en>Art of fighting</en>
 </p>
 <p>
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/artoffightingwiki.jpg]]
@@ -24,7 +24,7 @@ Art of fighting
 Same principle of SF2, made his own twist adding a rechargable energy bar limiting super moves uses and a camera that zoomed in / put following the characters.
 </p>
 <p>
-Asura Blade
+<en>Asura Blade</en>
 </p> 
 <p>
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/AsuraBladewiki.png]] 
@@ -33,7 +33,7 @@ Asura Blade
 Same idea, but with some sparce weapon usage and a 3-button layout instead of 6.
 </p>
 <p>
-The King of Fighters
+<en>The King of Fighters</en>
 </p>
 <p>
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/Kingoffighterswiki.jpg]] 
@@ -42,7 +42,7 @@ The King of Fighters
 Crossover of Art of fighting and Fatal Fury. Adds both mechanics and characters from both games in a extremly succesfull combination. The series still endures today. 
 </p>
 <p>
-Marvel vs Capcom 
+<en>Marvel vs Capcom </en>
 </p>
 <p>
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/MvCwiki.jpg]] 
@@ -51,7 +51,7 @@ Marvel vs Capcom
 First seen in X-men vs Street Fighter in '96, it's a street fighter game with 2 characters for player at the same time. Focuses in team mechanics and assists.
 </p>
 <p>
-Mortal Kombat
+<en>Mortal Kombat</en>
 </p>
 <p>
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/MortalKombatwiki.jpg]]
@@ -60,16 +60,16 @@ Mortal Kombat
 5 buttons, gameplay extremely similar to Street Fighter (with some extremely minor twists). Oddly enough, it's most famous innovation 8and selling point) is a mechanic that only comes into play once the match is over: the fatality. A cinematic-ish way to finnish your opponent once it's defeated.
 </p>
 <p>
-Tekken1 
+<en>Tekken1 </en>
 </p>
 <p>
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/tekken1wiki.jpg]]
 </p>
 <p>
-Probably the most disctinct of the bunch. Sawing the first day of light in '95, it crowned himself as the most popular 3D fighting game.
+Probably the most disctinct of the bunch. Seeing the first light of day in '95, it crowned himself as the most popular 3D fighting game.
 </p>
 <p>
-Crimson Alive 
+<en>Crimson Alive </en>
 </p>
 <p>
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/crimsonalivewiki.jpg]]
@@ -78,7 +78,7 @@ Crimson Alive
 late installment of the formula, appearing first in 2003. 6 button layout, focused in resource (energy) managment in order to both perform and avoid special moves.
 </p>
 <p>
-Fatal Fury 
+<en>Fatal Fury </en>
 </p>
 <p>
 [[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/assets/images/wiki/fatalfurywiki.jpg]]
