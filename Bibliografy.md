@@ -44,6 +44,7 @@
 31. <https://streetfighter.fandom.com/wiki/Chun-Li/Gallery>
 32. <https://streetfighter.fandom.com/wiki/Ryu/Gallery>
 33. <https://streetfighter.fandom.com/wiki/Zangief/Gallery#SFTM>
+34. <http://www.street.fighter.free.fr/mode7.php>
 
 <br> <br> 
 ***
