@@ -8,7 +8,7 @@
 Street Fighter II is a game with really fluid menus, with short screen changes looping constantly to get the player used to it as soon as possible. Firstly, there is the legal information and the instructions of the game, after which an animation transitions and the main menu appears. If no coin is added nor any button pressed, a sequence of the AI playing against itself will appear on screen, so that potential players might get attracted. When any input is given, the screen goes back to the main menu and into the character selection, followed by the vs screen and the fighting screen. Whenever the player wins a round, the game will pause to show the amount of points the player has earned and what is his total. After the battle has eneded, the quote of the winner will appear. If the player has lost, he has the chance to try again during a 10 seconds countdown before it goes back to the main menu, and in the opposite case, it will go back to the character selection menu, only to show which will be the next stage, and repeating until a bonus stage appears, or the player reaches the ending of a certain character, in which case it will go back to the main menu again.
 If it so happens that a second player is added, the game will stop wherever it might be to go to the character selection menu and start a battle with said player. When he loses, the game will continue, only that a small countdown to the right will appear as to indicate the 2nd player that, by inserting more coins, he can come back and fight against player one again. [[22|https://www.spriters-resource.com/arcade/streetfighter2/]], [[23|http://dsarena.free.fr/mugenlight/stages.php?refGame=1]], [[24|https://mugenarchive.com/forums/downloads.php]]
 
-![Workflow Menu image](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/workflow_menu.jpg)
+![Workflow Menu image](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/workflow_menu.jpg)
 
 ## HUD Analysis
 
@@ -16,7 +16,7 @@ The in-game user interphase is structured the same for each battle, starring in 
 
 
 With that said, let's show it point by point [[21|http://wiki.shoryuken.com/Street_Fighter_2:_The_World_Warrior]] : 
-![Game elements](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Figting_game_elements.png)
+![Game elements](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/Figting_game_elements.png)
 
 <ol>
 <li>Characters fighting</li>
@@ -47,31 +47,31 @@ With that said, let's show it point by point [[21|http://wiki.shoryuken.com/Stre
 
 ### Title Screen
 
-![Title Screen UI Image](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/title_screen.png)
+![Title Screen UI Image](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/title_screen.png)
 
 ### Characters Selection
 
-![Characters Selection UI Image](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/character_selection.png)
+![Characters Selection UI Image](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/character_selection.png)
 
 ### Portraits
 
-![Portraits 1](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/portraits_1.png)
-![Portraits 2](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/portraits_2.png)
-![Portraits 3](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/portraits_3.png)
-![Portraits 4](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/portraits_4.png)
+![Portraits 1](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits_1.png)
+![Portraits 2](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits_2.png)
+![Portraits 3](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits_3.png)
+![Portraits 4](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits_4.png)
 
 ### Victory Quotes
 
-![Victory Quotes Guiles, Ken and Chun Li](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/victory_quotes_guiles_ken_chunLi.png)
-![Victory Quotes Ryu, Honda and Blanka](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/victory_quotes_ryu_honda_blanka.png)
-![Victory Quotes Vega, Sagat and Bison](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/victory_quotes_vega_sagat_bison.png)
-![Victory Quotes Zangief, Dhalsim and Balrog](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/victory_quotes_zangief_dhalsim_balrog.png)
+![Victory Quotes Guiles, Ken and Chun Li](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/victory_quotes_guiles_ken_chunLi.png)
+![Victory Quotes Ryu, Honda and Blanka](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/victory_quotes_ryu_honda_blanka.png)
+![Victory Quotes Vega, Sagat and Bison](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/victory_quotes_vega_sagat_bison.png)
+![Victory Quotes Zangief, Dhalsim and Balrog](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/victory_quotes_zangief_dhalsim_balrog.png)
 
 ### Fight HUD
-![Fight HUD](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/fight_hud.png)
+![Fight HUD](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/fight_hud.png)
 
 ### VS Mode and Game Over screen elements
-![VS mode and game over screen elements](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/ui/vs_mode-game_over.png)
+![VS mode and game over screen elements](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/vs_mode-game_over.png)
 
 <br> <br> 
 ***
