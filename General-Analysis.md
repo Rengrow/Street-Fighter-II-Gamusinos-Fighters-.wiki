@@ -18,7 +18,7 @@ Street Fighter II: The World Warrior is a 1 vs 1, 2D fighting game, and one of t
 <en>Art of fighting</en>
 </p>
 <p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw//master/Game/assetsimages/wiki/artoffightingwiki.jpg]]
+[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/Game/assetsimages/wiki/artoffightingwiki.jpg]]
 </p>
 <p>
 Same principle of SF2, made his own twist adding a rechargable energy bar limiting super moves uses and a camera that zoomed in or stayed put, following the characters.
@@ -27,7 +27,7 @@ Same principle of SF2, made his own twist adding a rechargable energy bar limiti
 <en>Asura Blade</en>
 </p> 
 <p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw//master/Game/assetsimages/wiki/AsuraBladewiki.png]] 
+[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/Game/assetsimages/wiki/AsuraBladewiki.png]] 
 </p>
 <p>
 Same idea, but with some sparce weapon usage and a 3-button layout instead of 6.
@@ -36,7 +36,7 @@ Same idea, but with some sparce weapon usage and a 3-button layout instead of 6.
 <en>The King of Fighters</en>
 </p>
 <p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw//master/Game/assetsimages/wiki/Kingoffighterswiki.jpg]] 
+[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/Game/assetsimages/wiki/Kingoffighterswiki.jpg]] 
 </p>
 <p>
 Crossover of Art of fighting and Fatal Fury. Adds both mechanics and characters from both games in a extremly succesfull combination. The series still endures today. 
@@ -45,7 +45,7 @@ Crossover of Art of fighting and Fatal Fury. Adds both mechanics and characters 
 <en>Marvel vs Capcom </en>
 </p>
 <p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw//master/Game/assetsimages/wiki/MvCwiki.jpg]] 
+[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/Game/assetsimages/wiki/MvCwiki.jpg]] 
 </p>
 <p>
 First seen in X-men vs Street Fighter in '96, it's a street fighter game with 2 characters for player at the same time. Focuses in team mechanics and assists.
@@ -54,7 +54,7 @@ First seen in X-men vs Street Fighter in '96, it's a street fighter game with 2 
 <en>Mortal Kombat</en>
 </p>
 <p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw//master/Game/assetsimages/wiki/MortalKombatwiki.jpg]]
+[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/Game/assetsimages/wiki/MortalKombatwiki.jpg]]
 </p>
 <p>
 5 buttons, gameplay extremely similar to Street Fighter (with some extremely minor twists). Oddly enough, it's most famous innovation and selling point) is a mechanic that only comes into play once the match is over: the fatality, a flashy way to finnish your opponent once it's defeated.
@@ -63,7 +63,7 @@ First seen in X-men vs Street Fighter in '96, it's a street fighter game with 2 
 <en>Tekken1 </en>
 </p>
 <p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw//master/Game/assetsimages/wiki/tekken1wiki.jpg]]
+[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/Game/assetsimages/wiki/tekken1wiki.jpg]]
 </p>
 <p>
 Probably the most disctinct of the bunch. Seeing the first light of day in '95, it crowned himself as the most popular 3D fighting game.
@@ -72,7 +72,7 @@ Probably the most disctinct of the bunch. Seeing the first light of day in '95, 
 <en>Crimson Alive </en>
 </p>
 <p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw//master/Game/assetsimages/wiki/crimsonalivewiki.jpg]]
+[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/Game/assetsimages/wiki/crimsonalivewiki.jpg]]
 </p>
 <p>
 Late installment of the formula, appearing first in 2003. 6 button layout, focused in resource (energy) managment in order to both perform and avoid special moves.
@@ -81,7 +81,7 @@ Late installment of the formula, appearing first in 2003. 6 button layout, focus
 <en>Fatal Fury </en>
 </p>
 <p>
-[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw//master/Game/assetsimages/wiki/fatalfurywiki.jpg]]
+[[https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/raw/master/Game/assetsimages/wiki/fatalfurywiki.jpg]]
 </p>
 <p>
 Street fighter replica with one major disctinction: the fight takes place on two different X axis. The players are able to move between them in order to avoid the opponent for a while.
