@@ -75,7 +75,7 @@ The exact way RNG messes up with the calculations can be found on the tables at 
 <em>Street fighter 2: The World Warrior</em> first appeared back in 1991, serving as one of the cornerstones of the “fighting game” revolution than took arcades by storm in the late 80s, early 90s era. As a clear consequence of that, the device players used to play the game was an arcade stick, which was inserted itself on a arcade cabinet [[13|https://es.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior]]. Later on 1992, an adaptation was released for Super Nintendo [[11|https://streetfighter.fandom.com/wiki/Street_Fighter_series]],[[14|https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System]], slightly changing how the player interacted with the game. Further away from that period, the game has been re-mastered multiple times, hitting the latest instalment in 2017, with a Nintendo Switch adaptation [[11|https://streetfighter.fandom.com/wiki/Street_Fighter_series]]. In this explanation, we'll delve specifically into the arcade stick variant of the controls, since it's both the original and the intended way to experience the game.
 
 #### General Layout
-![6 buttons arcade stick layout](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Stick_wiki.png) [[16|https://newwavetoys.com/products/street-fighter-2-x-replicade]]
+![6 buttons arcade stick layout](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/Stick_wiki.png) [[16|https://newwavetoys.com/products/street-fighter-2-x-replicade]]
 
 
 First, we'll start with the basics of how an arcade stick is structured. Then, we'll discuss how that layout affects directly the playability of the game. 
@@ -99,11 +99,11 @@ So, how can the different aspects of the arcade stick impact gameplay? We'll go 
 
 Starting with the directional stick, there are 2 main properties that affect gameplay: the gate and the grip [[15|https://www.slagcoin.com/joystick/restrictors.html]], [[19|http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/]]. The gate is the piece of plastic of metal that is located beneath the stick itself, serving a double purpose:  lock it into motion, preventing it from moving freely without the player's action and limiting the are in which the stick can be moved.  
 
-![Average Arcade Gate ](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/gate_wiki.jpg) [[17|http://www.sanwa-d.co.jp/en/]]
+![Average Arcade Gate ](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/gate_wiki.jpg) [[17|http://www.sanwa-d.co.jp/en/]]
 
 Back in 1991, there were 2 types of gate: square gates (the originals, made in Japan) and the octagonal gates (found later in the USA/EU adaptation of the arcade game, following the typical occidental manufacture of arcades). [[15|https://www.slagcoin.com/joystick/restrictors.html]]
 
-![The main two types of gates](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/gates_types_wiki.png)
+![The main two types of gates](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/gates_types_wiki.png)
 
 Octagonal gate: an octagonal gate provides the user with a more sensitive response to diagonal direction. By limiting the area of the diagonal direction, the player seldom miss inputs a diagonal jump while trying to move forward or backwards (something extremely relevant if trying to input a special move, as we'll discuss later). As an added bonus, the hand position to input a crouching defence is quite different to a standing defence, since both positions don't share a vertex. 
 
@@ -120,11 +120,11 @@ The square gate presents only one main disadvantage: it's equal distribution of 
 
 The second attribute of the directional stick is the grip. Here, we see again 2 distinct model, one present in Japan and another one for EU/USA. The Japanese grip is quite a bit shorter than it's counterpart, topped with a sphere. The American stick is a bit bigger, topped with a rubber bat that descends all the way down to the middle of the stick itself.[[15|https://www.slagcoin.com/joystick/restrictors.html]], [[19|http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/]]
 
-![The two main types of sticks](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/tops_wiki.jpg)
+![The two main types of sticks](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/tops_wiki.jpg)
 
 Bluntly put, the Japanese grip is commonly regarded as flat out better. It's smaller, thus needing less movement to input the same commands than it's American counterpart. In addition, the grip of the hand itself around the stick is noticeably smoother in the Japanese version. This is direct consequence of it's spherical form, that allows the player to grab it in quite a different plethora of ways. Here, I'll present the most common ways of grabbing the stick, and whether or not such grip is possible using each type of stick. [[19|http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/]]
 
-![Most usual grip positions](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/Grip_types_Wiki.png) [[19|http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/]]
+![Most usual grip positions](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/Grip_types_Wiki.png) [[19|http://fighter101.net/main/2016/08/08/everything-you-ever-wanted-to-know-about-arcade-sticks/]]
 
 However, if already used at one grip doable on an American stick, the difference is small enough so a player might prefer to stick to a familiar American stick rather than start getting used all the way up from zero with a Japanese stick. However, other than for “legacy purposes” or particular feel-driven opinion, there is no reason why anyone should use a American grip over a Japanese one.
 
