@@ -4,11 +4,11 @@
 <p> Note: References are done in the wiki by placing a numer which directs the reader to that link in the bibliography. Clicking on the number sends the reader directly to said link.
 
 ### Gameplay of the original title
-[![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/thumbnail_gameplay.jpg)](https://www.youtube.com/watch?v=6OlenbCC4WI "Street Fighter II: The World Warrior arcade Ryu Gameplay")
+[![Street Fighter II: The World Warrior arcade Ryu Gameplay](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/thumbnail_gameplay.jpg)](https://www.youtube.com/watch?v=6OlenbCC4WI "Street Fighter II: The World Warrior arcade Ryu Gameplay")
 
 ### Team Logo
 
-![Gamusinos Fighters Logo](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/gamusinos_logo.png)
+![Gamusinos Fighters Logo](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/gamusinos_logo.png)
 
 ## Students involved
 - Ferran-Roger Basart i Bosch: [Github](https://github.com/ferba93)<br/>
@@ -22,7 +22,7 @@
 
 ## Team Photo
 
-![Team photo](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/assets/images/wiki/team_photo.jpg)
+![Team photo](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/wiki/team_photo.jpg)
 
 ## Index of sections
 - [Welcome page](https://github.com/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/wiki)
