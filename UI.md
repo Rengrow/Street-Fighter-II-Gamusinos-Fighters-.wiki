@@ -42,12 +42,16 @@ With that said, let's show it point by point [[21|http://wiki.shoryuken.com/Stre
 </ol>
 
 
-
 ## Spritesheet of all the UI elements
 
 ### Title Screen
 
-![Title Screen UI Image](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/title_screen.png)
+![Intro sheet](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/intro.png)
+
+![Logo 1 sheet](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/logo1.png)
+
+![Logo 2 sheet](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/logo2.png)
+
 
 ### Characters Selection
 
@@ -55,10 +59,7 @@ With that said, let's show it point by point [[21|http://wiki.shoryuken.com/Stre
 
 ### Portraits
 
-![Portraits 1](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits_1.png)
-![Portraits 2](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits_2.png)
-![Portraits 3](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits_3.png)
-![Portraits 4](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits_4.png)
+![Portraits](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/portraits.png)
 
 ### Victory Quotes
 
@@ -68,7 +69,7 @@ With that said, let's show it point by point [[21|http://wiki.shoryuken.com/Stre
 ![Victory Quotes Zangief, Dhalsim and Balrog](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/victory_quotes_zangief_dhalsim_balrog.png)
 
 ### Fight HUD
-![Fight HUD](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/fight_hud.png)
+![Fight HUD](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/fight_ui.png)
 
 ### VS Mode and Game Over screen elements
 ![VS mode and game over screen elements](/Rengrow/Street-Fighter-II-Gamusinos-Fighters-/blob/master/Game/assets/images/ui/vs_mode-game_over.png)
